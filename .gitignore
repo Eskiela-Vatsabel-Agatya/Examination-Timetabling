@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+results_quick/
+data/synthetic/*.csv
+data/synthetic/*.json
+data/toronto/Toronto.zip
+schedule.csv
