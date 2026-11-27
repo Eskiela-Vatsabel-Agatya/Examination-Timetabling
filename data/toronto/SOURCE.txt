@@ -1,0 +1,18 @@
+Toronto / Carter examination timetabling benchmark (Carter, Laporte & Lee, 1996), version I (original 13 instances)
+
+Source URL : https://people.cs.nott.ac.uk/pszrq/files/Toronto.zip
+             (linked from https://people.cs.nott.ac.uk/pszrq/data.htm, Rong Qu, University of Nottingham;
+              the original FTP ftp://ftp.mie.utoronto.ca/pub/carter/testprob/ is no longer active)
+Downloaded : 2026-11-27
+Size       : 643,567 bytes (zip), 26 files, 2,323,736 bytes uncompressed
+SHA-256    : 3d85eabaf97f3d2ce251d61f3482d9c883de17fc7dd6f515a55621b5382d8dd7  Toronto.zip
+Contents   : <name>.crs  (exam_id  number_of_students)   one line per exam
+             <name>.stu  (space-separated exam ids)      one line per student
+Handling   : treated as untrusted data; files are only parsed as text, never executed.
+
+Citations:
+  M. W. Carter, G. Laporte, and S. Y. Lee, "Examination timetabling: Algorithmic strategies and
+  applications," Journal of the Operational Research Society, vol. 47, no. 3, pp. 373-383, 1996.
+  R. Qu, E. K. Burke, B. McCollum, L. T. G. Merlot, and S. Y. Lee, "A survey of search methodologies
+  and automated system development for examination timetabling," Journal of Scheduling, vol. 12,
+  no. 1, pp. 55-89, 2009, doi: 10.1007/s10951-008-0077-5.
