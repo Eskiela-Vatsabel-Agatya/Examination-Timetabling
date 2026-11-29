@@ -1,0 +1,13 @@
+instance,group,n,edges,density,students,enrollments,max_degree,lb,greedy_slots,greedy_ms,greedy_natural_slots,greedy_natural_ms,bt_slots,bt_proven,bt_timed_out,bt_ms,bt_nodes,bt_backtracks,bt_lb_final,bnb_slots,bnb_proven,bnb_timed_out,bnb_ms,bnb_nodes,bnb_pruned,bnb_lb_final,bnb_note,greedy_proven_by_lb,qu_timeslots,qu_timeslots_source
+hec-s-92,exact,81,1363,0.4207,2823,10632,62,17,20,0.33,22,0.285,17,True,False,19748.133,1272242,1272161,17,17,True,False,5611.065,770061,8,17,order=degree; goal node popped (optimal),False,18,https://people.cs.nott.ac.uk/pszrq/data.htm
+sta-f-83,exact,139,1381,0.144,611,5751,61,13,13,0.38,13,0.285,13,True,False,18.196,0,0,13,13,True,False,18.308,0,0,13,"order=degree; LB = UB, greedy already optimal",True,13,https://people.cs.nott.ac.uk/pszrq/data.htm
+yor-f-83,exact,181,4706,0.2889,941,6034,117,18,23,0.931,27,0.845,23,False,True,300009.607,13169664,13169596,18,23,False,True,16182.617,1999944,0,18,order=degree; live-node limit 2000000 reached,False,21,https://people.cs.nott.ac.uk/pszrq/data.htm
+ute-s-92,exact,184,1430,0.0849,2749,11793,58,10,11,0.433,13,0.359,11,False,True,300001.982,41480192,41480109,10,11,False,True,300000.63,76359167,76079285,10,"order=degree; timeout, 204 live nodes left",False,10,https://people.cs.nott.ac.uk/pszrq/data.htm
+ear-f-83,exact,190,4793,0.2669,1125,8109,134,21,26,1.0,29,0.887,26,False,True,300002.435,11718656,11718614,21,26,False,True,18087.407,2072071,0,21,order=degree; live-node limit 2000000 reached,False,24,https://people.cs.nott.ac.uk/pszrq/data.htm
+tre-s-92,exact,261,6131,0.1807,4360,14901,145,20,23,1.307,29,1.198,23,False,True,300006.586,11969536,11969439,20,23,False,True,17382.586,2000034,0,20,order=degree; live-node limit 2000000 reached,False,23,https://people.cs.nott.ac.uk/pszrq/data.htm
+car-f-92,greedy-only,543,20305,0.138,18419,55522,381,24,32,3.951,44,3.774,,,,,,,,,,,,,,,,False,32,https://people.cs.nott.ac.uk/pszrq/data.htm
+car-s-91,greedy-only,682,29814,0.1284,16925,56877,472,23,34,7.01,48,5.129,,,,,,,,,,,,,,,,False,35,https://people.cs.nott.ac.uk/pszrq/data.htm
+kfu-s-93,greedy-only,461,5893,0.0556,5349,25113,247,19,20,1.494,25,1.219,,,,,,,,,,,,,,,,False,20,https://people.cs.nott.ac.uk/pszrq/data.htm
+lse-f-91,greedy-only,381,4531,0.0626,2726,10918,134,17,19,1.196,22,0.967,,,,,,,,,,,,,,,,False,18,https://people.cs.nott.ac.uk/pszrq/data.htm
+rye-s-93,greedy-only,486,8872,0.0753,11483,45051,274,21,25,2.069,28,1.681,,,,,,,,,,,,,,,,False,23,https://people.cs.nott.ac.uk/pszrq/data.htm
+uta-s-92,greedy-only,622,24249,0.1256,21266,58979,303,26,36,4.862,43,4.284,,,,,,,,,,,,,,,,False,35,https://people.cs.nott.ac.uk/pszrq/data.htm

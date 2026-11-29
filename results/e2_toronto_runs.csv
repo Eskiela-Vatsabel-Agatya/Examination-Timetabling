@@ -1,0 +1,37 @@
+experiment,setting,seed,students,enrollments,max_degree,lb_clique,algorithm,instance,n,edges,density,slots,optimal_proven,time_ms,nodes_expanded,backtracks,pruned,color_checks,timed_out,skipped,lb,ub,note
+E2,greedy-only,,18419,55522,381,24,greedy,car-f-92,543,20305,0.138,32,False,3.951,543,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,18419,55522,381,24,greedy-natural,car-f-92,543,20305,0.138,44,False,3.774,543,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,16925,56877,472,23,greedy,car-s-91,682,29814,0.1284,34,False,7.01,682,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,16925,56877,472,23,greedy-natural,car-s-91,682,29814,0.1284,48,False,5.129,682,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,1125,8109,134,21,backtracking,ear-f-83,190,4793,0.2669,26,False,300002.435,11718656,11718614,0,246091382,True,False,21,26,order=degree; timeout while testing m=21
+E2,exact,,1125,8109,134,21,bnb,ear-f-83,190,4793,0.2669,26,False,18087.407,2072071,0,0,45513176,True,False,21,26,order=degree; live-node limit 2000000 reached
+E2,exact,,1125,8109,134,21,greedy,ear-f-83,190,4793,0.2669,26,False,1.0,190,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,1125,8109,134,21,greedy-natural,ear-f-83,190,4793,0.2669,29,False,0.887,190,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,2823,10632,62,17,backtracking,hec-s-92,81,1363,0.4207,17,True,19748.133,1272242,1272161,0,21627455,False,False,17,20,order=degree; found m=17
+E2,exact,,2823,10632,62,17,bnb,hec-s-92,81,1363,0.4207,17,True,5611.065,770061,0,8,13858638,False,False,17,20,order=degree; goal node popped (optimal)
+E2,exact,,2823,10632,62,17,greedy,hec-s-92,81,1363,0.4207,20,False,0.33,81,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,2823,10632,62,17,greedy-natural,hec-s-92,81,1363,0.4207,22,False,0.285,81,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,5349,25113,247,19,greedy,kfu-s-93,461,5893,0.0556,20,False,1.494,461,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,5349,25113,247,19,greedy-natural,kfu-s-93,461,5893,0.0556,25,False,1.219,461,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,2726,10918,134,17,greedy,lse-f-91,381,4531,0.0626,19,False,1.196,381,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,2726,10918,134,17,greedy-natural,lse-f-91,381,4531,0.0626,22,False,0.967,381,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,11483,45051,274,21,greedy,rye-s-93,486,8872,0.0753,25,False,2.069,486,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,11483,45051,274,21,greedy-natural,rye-s-93,486,8872,0.0753,28,False,1.681,486,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,611,5751,61,13,backtracking,sta-f-83,139,1381,0.144,13,True,18.196,0,0,0,0,False,False,13,13,"order=degree; LB = UB, greedy already optimal"
+E2,exact,,611,5751,61,13,bnb,sta-f-83,139,1381,0.144,13,True,18.308,0,0,0,0,False,False,13,13,"order=degree; LB = UB, greedy already optimal"
+E2,exact,,611,5751,61,13,greedy,sta-f-83,139,1381,0.144,13,False,0.38,139,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,611,5751,61,13,greedy-natural,sta-f-83,139,1381,0.144,13,False,0.285,139,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,4360,14901,145,20,backtracking,tre-s-92,261,6131,0.1807,23,False,300006.586,11969536,11969439,0,239389852,True,False,20,23,order=degree; timeout while testing m=20
+E2,exact,,4360,14901,145,20,bnb,tre-s-92,261,6131,0.1807,23,False,17382.586,2000034,0,0,42000168,True,False,20,23,order=degree; live-node limit 2000000 reached
+E2,exact,,4360,14901,145,20,greedy,tre-s-92,261,6131,0.1807,23,False,1.307,261,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,4360,14901,145,20,greedy-natural,tre-s-92,261,6131,0.1807,29,False,1.198,261,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,21266,58979,303,26,greedy,uta-s-92,622,24249,0.1256,36,False,4.862,622,0,0,0,False,False,,,heuristic; optimality not checked
+E2,greedy-only,,21266,58979,303,26,greedy-natural,uta-s-92,622,24249,0.1256,43,False,4.284,622,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,2749,11793,58,10,backtracking,ute-s-92,184,1430,0.0849,11,False,300001.982,41480192,41480109,0,414801468,True,False,10,11,order=degree; timeout while testing m=10
+E2,exact,,2749,11793,58,10,bnb,ute-s-92,184,1430,0.0849,11,False,300000.63,76359167,0,76079285,839670829,True,False,10,11,"order=degree; timeout, 204 live nodes left"
+E2,exact,,2749,11793,58,10,greedy,ute-s-92,184,1430,0.0849,11,False,0.433,184,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,2749,11793,58,10,greedy-natural,ute-s-92,184,1430,0.0849,13,False,0.359,184,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,941,6034,117,18,backtracking,yor-f-83,181,4706,0.2889,23,False,300009.607,13169664,13169596,0,237053355,True,False,18,23,order=degree; timeout while testing m=18
+E2,exact,,941,6034,117,18,bnb,yor-f-83,181,4706,0.2889,23,False,16182.617,1999944,0,0,37998561,True,False,18,23,order=degree; live-node limit 2000000 reached
+E2,exact,,941,6034,117,18,greedy,yor-f-83,181,4706,0.2889,23,False,0.931,181,0,0,0,False,False,,,heuristic; optimality not checked
+E2,exact,,941,6034,117,18,greedy-natural,yor-f-83,181,4706,0.2889,27,False,0.845,181,0,0,0,False,False,,,heuristic; optimality not checked
