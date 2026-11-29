@@ -1,0 +1,451 @@
+experiment,setting,seed,students,enrollments,max_degree,lb_clique,algorithm,instance,n,edges,density,slots,optimal_proven,time_ms,nodes_expanded,backtracks,pruned,color_checks,timed_out,skipped,lb,ub,note
+E1,default,1001,50,219,9,10,backtracking,syn-default-n10-s1001,10,45,1.0,10,True,0.13,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1001,50,219,9,10,bnb,syn-default-n10-s1001,10,45,1.0,10,True,0.121,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1001,50,219,9,10,brute,syn-default-n10-s1001,10,45,1.0,10,False,60000.097,94523392,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,default,1001,50,219,9,10,greedy,syn-default-n10-s1001,10,45,1.0,10,False,0.031,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1001,50,219,9,10,greedy-natural,syn-default-n10-s1001,10,45,1.0,10,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1002,50,223,9,10,backtracking,syn-default-n10-s1002,10,45,1.0,10,True,0.137,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1002,50,223,9,10,bnb,syn-default-n10-s1002,10,45,1.0,10,True,0.124,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1002,50,223,9,10,brute,syn-default-n10-s1002,10,45,1.0,10,False,60000.971,95256576,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,default,1002,50,223,9,10,greedy,syn-default-n10-s1002,10,45,1.0,10,False,0.029,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1002,50,223,9,10,greedy-natural,syn-default-n10-s1002,10,45,1.0,10,False,0.039,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1003,50,231,9,10,backtracking,syn-default-n10-s1003,10,45,1.0,10,True,0.151,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1003,50,231,9,10,bnb,syn-default-n10-s1003,10,45,1.0,10,True,0.123,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1003,50,231,9,10,brute,syn-default-n10-s1003,10,45,1.0,10,False,60001.012,95531008,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,default,1003,50,231,9,10,greedy,syn-default-n10-s1003,10,45,1.0,10,False,0.029,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1003,50,231,9,10,greedy-natural,syn-default-n10-s1003,10,45,1.0,10,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1004,50,220,9,10,backtracking,syn-default-n10-s1004,10,45,1.0,10,True,0.139,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1004,50,220,9,10,bnb,syn-default-n10-s1004,10,45,1.0,10,True,0.129,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1004,50,220,9,10,brute,syn-default-n10-s1004,10,45,1.0,10,False,60001.957,94330880,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,default,1004,50,220,9,10,greedy,syn-default-n10-s1004,10,45,1.0,10,False,0.029,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1004,50,220,9,10,greedy-natural,syn-default-n10-s1004,10,45,1.0,10,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1005,50,237,9,10,backtracking,syn-default-n10-s1005,10,45,1.0,10,True,0.135,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1005,50,237,9,10,bnb,syn-default-n10-s1005,10,45,1.0,10,True,0.125,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,default,1005,50,237,9,10,brute,syn-default-n10-s1005,10,45,1.0,10,False,60001.368,95498240,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,default,1005,50,237,9,10,greedy,syn-default-n10-s1005,10,45,1.0,10,False,0.03,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1005,50,237,9,10,greedy-natural,syn-default-n10-s1005,10,45,1.0,10,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1501,75,325,14,15,backtracking,syn-default-n15-s1501,15,105,1.0,15,True,0.222,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1501,75,325,14,15,bnb,syn-default-n15-s1501,15,105,1.0,15,True,0.246,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1501,75,325,14,15,greedy,syn-default-n15-s1501,15,105,1.0,15,False,0.044,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1501,75,325,14,15,greedy-natural,syn-default-n15-s1501,15,105,1.0,15,False,0.039,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1502,75,352,14,15,backtracking,syn-default-n15-s1502,15,105,1.0,15,True,0.23,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1502,75,352,14,15,bnb,syn-default-n15-s1502,15,105,1.0,15,True,0.213,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1502,75,352,14,15,greedy,syn-default-n15-s1502,15,105,1.0,15,False,0.045,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1502,75,352,14,15,greedy-natural,syn-default-n15-s1502,15,105,1.0,15,False,0.038,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1503,75,353,14,15,backtracking,syn-default-n15-s1503,15,105,1.0,15,True,0.35,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1503,75,353,14,15,bnb,syn-default-n15-s1503,15,105,1.0,15,True,0.331,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1503,75,353,14,15,greedy,syn-default-n15-s1503,15,105,1.0,15,False,0.044,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1503,75,353,14,15,greedy-natural,syn-default-n15-s1503,15,105,1.0,15,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1504,75,344,14,15,backtracking,syn-default-n15-s1504,15,105,1.0,15,True,0.349,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1504,75,344,14,15,bnb,syn-default-n15-s1504,15,105,1.0,15,True,0.337,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1504,75,344,14,15,greedy,syn-default-n15-s1504,15,105,1.0,15,False,0.042,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1504,75,344,14,15,greedy-natural,syn-default-n15-s1504,15,105,1.0,15,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1505,75,330,14,15,backtracking,syn-default-n15-s1505,15,105,1.0,15,True,0.346,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1505,75,330,14,15,bnb,syn-default-n15-s1505,15,105,1.0,15,True,0.329,0,0,0,0,False,False,15,15,"order=degree; LB = UB, greedy already optimal"
+E1,default,1505,75,330,14,15,greedy,syn-default-n15-s1505,15,105,1.0,15,False,0.042,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,1505,75,330,14,15,greedy-natural,syn-default-n15-s1505,15,105,1.0,15,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2001,100,439,19,19,backtracking,syn-default-n20-s2001,20,188,0.9895,19,True,3.307,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2001,100,439,19,19,bnb,syn-default-n20-s2001,20,188,0.9895,19,True,3.206,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2001,100,439,19,19,greedy,syn-default-n20-s2001,20,188,0.9895,19,False,0.067,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2001,100,439,19,19,greedy-natural,syn-default-n20-s2001,20,188,0.9895,19,False,0.056,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2002,100,460,19,19,backtracking,syn-default-n20-s2002,20,189,0.9947,19,True,3.626,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2002,100,460,19,19,bnb,syn-default-n20-s2002,20,189,0.9947,19,True,3.491,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2002,100,460,19,19,greedy,syn-default-n20-s2002,20,189,0.9947,19,False,0.067,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2002,100,460,19,19,greedy-natural,syn-default-n20-s2002,20,189,0.9947,19,False,0.057,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2003,100,438,19,17,backtracking,syn-default-n20-s2003,20,187,0.9842,17,True,3.752,0,0,0,0,False,False,17,17,"order=degree; LB = UB, greedy already optimal"
+E1,default,2003,100,438,19,17,bnb,syn-default-n20-s2003,20,187,0.9842,17,True,3.644,0,0,0,0,False,False,17,17,"order=degree; LB = UB, greedy already optimal"
+E1,default,2003,100,438,19,17,greedy,syn-default-n20-s2003,20,187,0.9842,17,False,0.066,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2003,100,438,19,17,greedy-natural,syn-default-n20-s2003,20,187,0.9842,17,False,0.055,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2004,100,461,19,19,backtracking,syn-default-n20-s2004,20,189,0.9947,19,True,3.456,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2004,100,461,19,19,bnb,syn-default-n20-s2004,20,189,0.9947,19,True,3.469,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2004,100,461,19,19,greedy,syn-default-n20-s2004,20,189,0.9947,19,False,0.065,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2004,100,461,19,19,greedy-natural,syn-default-n20-s2004,20,189,0.9947,19,False,0.057,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2005,100,452,19,19,backtracking,syn-default-n20-s2005,20,189,0.9947,19,True,3.576,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2005,100,452,19,19,bnb,syn-default-n20-s2005,20,189,0.9947,19,True,3.8,0,0,0,0,False,False,19,19,"order=degree; LB = UB, greedy already optimal"
+E1,default,2005,100,452,19,19,greedy,syn-default-n20-s2005,20,189,0.9947,19,False,0.066,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2005,100,452,19,19,greedy-natural,syn-default-n20-s2005,20,189,0.9947,19,False,0.058,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2501,125,539,24,17,backtracking,syn-default-n25-s2501,25,285,0.95,17,True,7.32,35,10,0,431,False,False,17,18,order=degree; found m=17
+E1,default,2501,125,539,24,17,bnb,syn-default-n25-s2501,25,285,0.95,17,True,7.148,35,0,13,470,False,False,17,18,order=degree; goal node popped (optimal)
+E1,default,2501,125,539,24,17,greedy,syn-default-n25-s2501,25,285,0.95,18,False,0.093,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2501,125,539,24,17,greedy-natural,syn-default-n25-s2501,25,285,0.95,17,False,0.074,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2502,125,569,24,20,backtracking,syn-default-n25-s2502,25,292,0.9733,20,True,8.375,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,2502,125,569,24,20,bnb,syn-default-n25-s2502,25,292,0.9733,20,True,8.173,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,2502,125,569,24,20,greedy,syn-default-n25-s2502,25,292,0.9733,20,False,0.093,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2502,125,569,24,20,greedy-natural,syn-default-n25-s2502,25,292,0.9733,21,False,0.078,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2503,125,574,24,22,backtracking,syn-default-n25-s2503,25,297,0.99,22,True,8.708,0,0,0,0,False,False,22,22,"order=degree; LB = UB, greedy already optimal"
+E1,default,2503,125,574,24,22,bnb,syn-default-n25-s2503,25,297,0.99,22,True,8.708,0,0,0,0,False,False,22,22,"order=degree; LB = UB, greedy already optimal"
+E1,default,2503,125,574,24,22,greedy,syn-default-n25-s2503,25,297,0.99,22,False,0.105,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2503,125,574,24,22,greedy-natural,syn-default-n25-s2503,25,297,0.99,22,False,0.077,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2504,125,561,24,21,backtracking,syn-default-n25-s2504,25,295,0.9833,21,True,8.655,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,2504,125,561,24,21,bnb,syn-default-n25-s2504,25,295,0.9833,21,True,8.401,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,2504,125,561,24,21,greedy,syn-default-n25-s2504,25,295,0.9833,21,False,0.092,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2504,125,561,24,21,greedy-natural,syn-default-n25-s2504,25,295,0.9833,21,False,0.077,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2505,125,572,24,20,backtracking,syn-default-n25-s2505,25,292,0.9733,20,True,8.15,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,2505,125,572,24,20,bnb,syn-default-n25-s2505,25,292,0.9733,20,True,8.113,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,2505,125,572,24,20,greedy,syn-default-n25-s2505,25,292,0.9733,20,False,0.094,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,2505,125,572,24,20,greedy-natural,syn-default-n25-s2505,25,292,0.9733,20,False,0.077,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3001,150,655,29,21,backtracking,syn-default-n30-s3001,30,409,0.9402,21,True,13.056,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,3001,150,655,29,21,bnb,syn-default-n30-s3001,30,409,0.9402,21,True,13.071,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,3001,150,655,29,21,greedy,syn-default-n30-s3001,30,409,0.9402,21,False,0.114,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3001,150,655,29,21,greedy-natural,syn-default-n30-s3001,30,409,0.9402,23,False,0.1,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3002,150,692,29,21,backtracking,syn-default-n30-s3002,30,415,0.954,21,True,13.244,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,3002,150,692,29,21,bnb,syn-default-n30-s3002,30,415,0.954,21,True,13.497,0,0,0,0,False,False,21,21,"order=degree; LB = UB, greedy already optimal"
+E1,default,3002,150,692,29,21,greedy,syn-default-n30-s3002,30,415,0.954,21,False,0.119,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3002,150,692,29,21,greedy-natural,syn-default-n30-s3002,30,415,0.954,21,False,0.096,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3003,150,701,29,22,backtracking,syn-default-n30-s3003,30,415,0.954,22,True,14.418,0,0,0,0,False,False,22,22,"order=degree; LB = UB, greedy already optimal"
+E1,default,3003,150,701,29,22,bnb,syn-default-n30-s3003,30,415,0.954,22,True,14.286,0,0,0,0,False,False,22,22,"order=degree; LB = UB, greedy already optimal"
+E1,default,3003,150,701,29,22,greedy,syn-default-n30-s3003,30,415,0.954,22,False,0.123,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3003,150,701,29,22,greedy-natural,syn-default-n30-s3003,30,415,0.954,22,False,0.099,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3004,150,660,29,18,backtracking,syn-default-n30-s3004,30,413,0.9494,18,True,11.824,0,0,0,0,False,False,18,18,"order=degree; LB = UB, greedy already optimal"
+E1,default,3004,150,660,29,18,bnb,syn-default-n30-s3004,30,413,0.9494,18,True,11.896,0,0,0,0,False,False,18,18,"order=degree; LB = UB, greedy already optimal"
+E1,default,3004,150,660,29,18,greedy,syn-default-n30-s3004,30,413,0.9494,18,False,0.116,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3004,150,660,29,18,greedy-natural,syn-default-n30-s3004,30,413,0.9494,19,False,0.091,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3005,150,683,29,20,backtracking,syn-default-n30-s3005,30,415,0.954,20,True,13.208,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,3005,150,683,29,20,bnb,syn-default-n30-s3005,30,415,0.954,20,True,13.11,0,0,0,0,False,False,20,20,"order=degree; LB = UB, greedy already optimal"
+E1,default,3005,150,683,29,20,greedy,syn-default-n30-s3005,30,415,0.954,20,False,0.113,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,3005,150,683,29,20,greedy-natural,syn-default-n30-s3005,30,415,0.954,21,False,0.094,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4001,200,887,39,21,backtracking,syn-default-n40-s4001,40,691,0.8859,21,True,43.295,2538,2498,0,52909,False,False,21,22,order=degree; found m=21
+E1,default,4001,200,887,39,21,bnb,syn-default-n40-s4001,40,691,0.8859,21,True,15.714,169,0,115,3409,False,False,21,22,order=degree; goal node popped (optimal)
+E1,default,4001,200,887,39,21,greedy,syn-default-n40-s4001,40,691,0.8859,22,False,0.166,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4001,200,887,39,21,greedy-natural,syn-default-n40-s4001,40,691,0.8859,24,False,0.144,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4002,200,906,39,20,backtracking,syn-default-n40-s4002,40,699,0.8962,20,True,204.24,12078,12038,0,241199,False,False,20,21,order=degree; found m=20
+E1,default,4002,200,906,39,20,bnb,syn-default-n40-s4002,40,699,0.8962,20,True,18.959,2120,0,1691,43775,False,False,20,21,order=degree; goal node popped (optimal)
+E1,default,4002,200,906,39,20,greedy,syn-default-n40-s4002,40,699,0.8962,21,False,0.167,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4002,200,906,39,20,greedy-natural,syn-default-n40-s4002,40,699,0.8962,24,False,0.152,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4003,200,879,39,19,backtracking,syn-default-n40-s4003,40,683,0.8756,21,False,60015.867,2586624,2586596,0,49145605,True,False,19,21,order=degree; timeout while testing m=19
+E1,default,4003,200,879,39,19,bnb,syn-default-n40-s4003,40,683,0.8756,20,True,125.389,10543,0,8541,208854,False,False,20,21,order=degree; goal node popped (optimal)
+E1,default,4003,200,879,39,19,greedy,syn-default-n40-s4003,40,683,0.8756,21,False,0.165,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4003,200,879,39,19,greedy-natural,syn-default-n40-s4003,40,683,0.8756,22,False,0.143,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4004,200,915,39,20,backtracking,syn-default-n40-s4004,40,690,0.8846,20,True,38.711,74,34,0,1121,False,False,20,21,order=degree; found m=20
+E1,default,4004,200,915,39,20,bnb,syn-default-n40-s4004,40,690,0.8846,20,True,39.447,74,0,47,1317,False,False,20,21,order=degree; goal node popped (optimal)
+E1,default,4004,200,915,39,20,greedy,syn-default-n40-s4004,40,690,0.8846,21,False,0.183,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4004,200,915,39,20,greedy-natural,syn-default-n40-s4004,40,690,0.8846,22,False,0.149,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4005,200,908,39,19,backtracking,syn-default-n40-s4005,40,701,0.8987,20,False,60012.782,2625536,2625498,0,49884858,True,False,19,20,order=degree; timeout while testing m=19
+E1,default,4005,200,908,39,19,bnb,syn-default-n40-s4005,40,701,0.8987,20,True,44.113,635,0,511,12233,False,False,20,20,"order=degree; queue empty, incumbent optimal"
+E1,default,4005,200,908,39,19,greedy,syn-default-n40-s4005,40,701,0.8987,20,False,0.165,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,4005,200,908,39,19,greedy-natural,syn-default-n40-s4005,40,701,0.8987,22,False,0.141,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5001,250,1138,48,17,backtracking,syn-default-n50-s5001,50,1012,0.8261,21,False,60012.348,3291136,3291106,0,55949075,True,False,17,21,order=degree; timeout while testing m=17
+E1,default,5001,250,1138,48,17,bnb,syn-default-n50-s5001,50,1012,0.8261,19,True,1447.938,146590,0,64,2769821,False,False,19,21,order=degree; goal node popped (optimal)
+E1,default,5001,250,1138,48,17,greedy,syn-default-n50-s5001,50,1012,0.8261,21,False,0.263,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5001,250,1138,48,17,greedy-natural,syn-default-n50-s5001,50,1012,0.8261,22,False,0.193,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5002,250,1125,47,18,backtracking,syn-default-n50-s5002,50,1020,0.8327,23,False,60012.007,3057664,3057633,0,55037686,True,False,18,23,order=degree; timeout while testing m=18
+E1,default,5002,250,1125,47,18,bnb,syn-default-n50-s5002,50,1020,0.8327,20,True,1415.148,136136,0,3,2710578,False,False,20,23,order=degree; goal node popped (optimal)
+E1,default,5002,250,1125,47,18,greedy,syn-default-n50-s5002,50,1020,0.8327,23,False,0.223,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5002,250,1125,47,18,greedy-natural,syn-default-n50-s5002,50,1020,0.8327,24,False,0.197,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5003,250,1140,48,19,backtracking,syn-default-n50-s5003,50,1032,0.8424,22,False,60007.027,3055616,3055584,0,58056433,True,False,19,22,order=degree; timeout while testing m=19
+E1,default,5003,250,1140,48,19,bnb,syn-default-n50-s5003,50,1032,0.8424,20,True,344.964,42157,0,2,839694,False,False,20,22,order=degree; goal node popped (optimal)
+E1,default,5003,250,1140,48,19,greedy,syn-default-n50-s5003,50,1032,0.8424,22,False,0.228,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5003,250,1140,48,19,greedy-natural,syn-default-n50-s5003,50,1032,0.8424,25,False,0.196,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5004,250,1140,46,17,backtracking,syn-default-n50-s5004,50,1002,0.818,20,False,60016.819,3662848,3662819,0,62268192,True,False,17,20,order=degree; timeout while testing m=17
+E1,default,5004,250,1140,46,17,bnb,syn-default-n50-s5004,50,1002,0.818,19,True,2293.381,301547,0,7,5704860,False,False,19,20,order=degree; goal node popped (optimal)
+E1,default,5004,250,1140,46,17,greedy,syn-default-n50-s5004,50,1002,0.818,20,False,0.218,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5004,250,1140,46,17,greedy-natural,syn-default-n50-s5004,50,1002,0.818,23,False,0.205,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5005,250,1124,47,18,backtracking,syn-default-n50-s5005,50,1015,0.8286,22,False,60007.271,3484672,3484644,0,62723872,True,False,18,22,order=degree; timeout while testing m=18
+E1,default,5005,250,1124,47,18,bnb,syn-default-n50-s5005,50,1015,0.8286,20,True,391.758,48540,0,1,966375,False,False,20,22,order=degree; goal node popped (optimal)
+E1,default,5005,250,1124,47,18,greedy,syn-default-n50-s5005,50,1015,0.8286,22,False,0.227,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,5005,250,1124,47,18,greedy-natural,syn-default-n50-s5005,50,1015,0.8286,24,False,0.192,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7501,375,1676,66,16,backtracking,syn-default-n75-s7501,75,1870,0.6739,22,False,60024.298,2820096,2820060,0,45121284,True,False,16,22,order=degree; timeout while testing m=16
+E1,default,7501,375,1676,66,16,bnb,syn-default-n75-s7501,75,1870,0.6739,22,False,20370.2,2083814,0,0,35335724,True,False,16,22,order=degree; live-node limit 2000000 reached
+E1,default,7501,375,1676,66,16,greedy,syn-default-n75-s7501,75,1870,0.6739,22,False,0.392,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7501,375,1676,66,16,greedy-natural,syn-default-n75-s7501,75,1870,0.6739,24,False,0.349,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7502,375,1682,65,14,backtracking,syn-default-n75-s7502,75,1870,0.6739,22,False,60024.45,3239936,3239901,0,45358877,True,False,14,22,order=degree; timeout while testing m=14
+E1,default,7502,375,1682,65,14,bnb,syn-default-n75-s7502,75,1870,0.6739,22,False,20629.544,2227424,0,0,33153208,True,False,14,22,order=degree; live-node limit 2000000 reached
+E1,default,7502,375,1682,65,14,greedy,syn-default-n75-s7502,75,1870,0.6739,22,False,0.425,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7502,375,1682,65,14,greedy-natural,syn-default-n75-s7502,75,1870,0.6739,24,False,0.343,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7503,375,1692,62,15,backtracking,syn-default-n75-s7503,75,1911,0.6886,22,False,60014.83,2893824,2893798,0,43407153,True,False,15,22,order=degree; timeout while testing m=15
+E1,default,7503,375,1692,62,15,bnb,syn-default-n75-s7503,75,1911,0.6886,22,False,21632.846,2284885,0,0,36215397,True,False,15,22,order=degree; live-node limit 2000000 reached
+E1,default,7503,375,1692,62,15,greedy,syn-default-n75-s7503,75,1911,0.6886,22,False,0.443,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7503,375,1692,62,15,greedy-natural,syn-default-n75-s7503,75,1911,0.6886,27,False,0.339,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7504,375,1689,60,14,backtracking,syn-default-n75-s7504,75,1917,0.6908,21,False,60010.2,3238912,3238885,0,45344589,True,False,14,21,order=degree; timeout while testing m=14
+E1,default,7504,375,1689,60,14,bnb,syn-default-n75-s7504,75,1917,0.6908,21,False,22307.799,2253856,0,0,35228868,True,False,15,21,order=degree; live-node limit 2000000 reached
+E1,default,7504,375,1689,60,14,greedy,syn-default-n75-s7504,75,1917,0.6908,21,False,0.459,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7504,375,1689,60,14,greedy-natural,syn-default-n75-s7504,75,1917,0.6908,26,False,0.377,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7505,375,1697,63,15,backtracking,syn-default-n75-s7505,75,1926,0.6941,24,False,60006.245,2982912,2982888,0,44743503,True,False,15,24,order=degree; timeout while testing m=15
+E1,default,7505,375,1697,63,15,bnb,syn-default-n75-s7505,75,1926,0.6941,24,False,21667.469,2111267,0,0,35598834,True,False,16,24,order=degree; live-node limit 2000000 reached
+E1,default,7505,375,1697,63,15,greedy,syn-default-n75-s7505,75,1926,0.6941,24,False,0.474,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,7505,375,1697,63,15,greedy-natural,syn-default-n75-s7505,75,1926,0.6941,25,False,0.362,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10001,500,2232,77,13,backtracking,syn-default-n100-s10001,100,2789,0.5634,23,False,60012.752,3456000,3455976,0,44927867,True,False,13,23,order=degree; timeout while testing m=13
+E1,default,10001,500,2232,77,13,bnb,syn-default-n100-s10001,100,2789,0.5634,23,False,21438.903,2255101,0,0,32360971,True,False,14,23,order=degree; live-node limit 2000000 reached
+E1,default,10001,500,2232,77,13,greedy,syn-default-n100-s10001,100,2789,0.5634,23,False,0.586,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10001,500,2232,77,13,greedy-natural,syn-default-n100-s10001,100,2789,0.5634,27,False,0.551,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10002,500,2278,79,12,backtracking,syn-default-n100-s10002,100,2928,0.5915,22,False,60000.742,3761152,3761127,0,45133692,True,False,12,22,order=degree; timeout while testing m=12
+E1,default,10002,500,2278,79,12,bnb,syn-default-n100-s10002,100,2928,0.5915,22,False,21501.307,2361405,0,0,31476708,True,False,13,22,order=degree; live-node limit 2000000 reached
+E1,default,10002,500,2278,79,12,greedy,syn-default-n100-s10002,100,2928,0.5915,22,False,0.605,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10002,500,2278,79,12,greedy-natural,syn-default-n100-s10002,100,2928,0.5915,27,False,0.512,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10003,500,2249,72,12,backtracking,syn-default-n100-s10003,100,2828,0.5713,22,False,60017.68,3707904,3707884,0,44494726,True,False,12,22,order=degree; timeout while testing m=12
+E1,default,10003,500,2249,72,12,bnb,syn-default-n100-s10003,100,2828,0.5713,22,False,22015.72,2327714,0,0,32156502,True,False,13,22,order=degree; live-node limit 2000000 reached
+E1,default,10003,500,2249,72,12,greedy,syn-default-n100-s10003,100,2828,0.5713,22,False,0.614,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10003,500,2249,72,12,greedy-natural,syn-default-n100-s10003,100,2828,0.5713,27,False,0.5,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10004,500,2247,79,13,backtracking,syn-default-n100-s10004,100,2813,0.5683,22,False,60000.338,3451904,3451877,0,44874596,True,False,13,22,order=degree; timeout while testing m=13
+E1,default,10004,500,2247,79,13,bnb,syn-default-n100-s10004,100,2813,0.5683,22,False,23017.813,2323998,0,0,34154862,True,False,14,22,order=degree; live-node limit 2000000 reached
+E1,default,10004,500,2247,79,13,greedy,syn-default-n100-s10004,100,2813,0.5683,22,False,0.575,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10004,500,2247,79,13,greedy-natural,syn-default-n100-s10004,100,2813,0.5683,26,False,0.512,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10005,500,2293,74,13,backtracking,syn-default-n100-s10005,100,2917,0.5893,24,False,60013.226,3377152,3377124,0,43902803,True,False,13,24,order=degree; timeout while testing m=13
+E1,default,10005,500,2293,74,13,bnb,syn-default-n100-s10005,100,2917,0.5893,24,False,18796.218,2066470,0,0,28856678,True,False,13,24,order=degree; live-node limit 2000000 reached
+E1,default,10005,500,2293,74,13,greedy,syn-default-n100-s10005,100,2917,0.5893,24,False,0.57,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,10005,500,2293,74,13,greedy-natural,syn-default-n100-s10005,100,2917,0.5893,25,False,0.522,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15001,750,3429,90,10,backtracking,syn-default-n150-s15001,150,4954,0.4433,24,False,60019.943,4056064,4056037,0,40560507,True,False,10,24,order=degree; timeout while testing m=10
+E1,default,15001,750,3429,90,10,bnb,syn-default-n150-s15001,150,4954,0.4433,24,False,18031.648,2136207,0,0,23349407,True,False,10,24,order=degree; live-node limit 2000000 reached
+E1,default,15001,750,3429,90,10,greedy,syn-default-n150-s15001,150,4954,0.4433,24,False,1.007,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15001,750,3429,90,10,greedy-natural,syn-default-n150-s15001,150,4954,0.4433,28,False,0.871,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15002,750,3407,89,11,backtracking,syn-default-n150-s15002,150,4959,0.4438,24,False,60009.08,3648512,3648483,0,40133488,True,False,11,24,order=degree; timeout while testing m=11
+E1,default,15002,750,3407,89,11,bnb,syn-default-n150-s15002,150,4959,0.4438,24,False,18345.2,2098032,0,0,25066349,True,False,11,24,order=degree; live-node limit 2000000 reached
+E1,default,15002,750,3407,89,11,greedy,syn-default-n150-s15002,150,4959,0.4438,24,False,0.948,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15002,750,3407,89,11,greedy-natural,syn-default-n150-s15002,150,4959,0.4438,28,False,0.904,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15003,750,3414,90,10,backtracking,syn-default-n150-s15003,150,4946,0.4426,24,False,60020.086,3940352,3940324,0,39403387,True,False,10,24,order=degree; timeout while testing m=10
+E1,default,15003,750,3414,90,10,bnb,syn-default-n150-s15003,150,4946,0.4426,24,False,18566.442,2184208,0,0,23812742,True,False,10,24,order=degree; live-node limit 2000000 reached
+E1,default,15003,750,3414,90,10,greedy,syn-default-n150-s15003,150,4946,0.4426,24,False,0.978,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15003,750,3414,90,10,greedy-natural,syn-default-n150-s15003,150,4946,0.4426,28,False,0.864,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15004,750,3399,94,11,backtracking,syn-default-n150-s15004,150,4902,0.4387,26,False,60014.498,3846144,3846114,0,42307430,True,False,11,26,order=degree; timeout while testing m=11
+E1,default,15004,750,3399,94,11,bnb,syn-default-n150-s15004,150,4902,0.4387,26,False,17914.305,2023445,0,0,24256031,True,False,11,26,order=degree; live-node limit 2000000 reached
+E1,default,15004,750,3399,94,11,greedy,syn-default-n150-s15004,150,4902,0.4387,26,False,0.94,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15004,750,3399,94,11,greedy-natural,syn-default-n150-s15004,150,4902,0.4387,27,False,0.88,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15005,750,3338,88,11,backtracking,syn-default-n150-s15005,150,4721,0.4225,23,False,60011.042,3876864,3876840,0,42645374,True,False,11,23,order=degree; timeout while testing m=11
+E1,default,15005,750,3338,88,11,bnb,syn-default-n150-s15005,150,4721,0.4225,23,False,17970.742,2074144,0,0,24811985,True,False,11,23,order=degree; live-node limit 2000000 reached
+E1,default,15005,750,3338,88,11,greedy,syn-default-n150-s15005,150,4721,0.4225,23,False,0.996,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,15005,750,3338,88,11,greedy-natural,syn-default-n150-s15005,150,4721,0.4225,26,False,0.822,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20001,1000,4436,101,9,backtracking,syn-default-n200-s20001,200,6761,0.3397,24,False,60008.515,4442112,4442080,0,39978873,True,False,9,24,order=degree; timeout while testing m=9
+E1,default,20001,1000,4436,101,9,bnb,syn-default-n200-s20001,200,6761,0.3397,24,False,17226.79,2014375,0,0,20128164,True,False,9,24,order=degree; live-node limit 2000000 reached
+E1,default,20001,1000,4436,101,9,greedy,syn-default-n200-s20001,200,6761,0.3397,24,False,1.328,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20001,1000,4436,101,9,greedy-natural,syn-default-n200-s20001,200,6761,0.3397,26,False,1.192,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20002,1000,4485,99,8,backtracking,syn-default-n200-s20002,200,6886,0.346,24,False,60005.468,4749312,4749292,0,37994417,True,False,8,24,order=degree; timeout while testing m=8
+E1,default,20002,1000,4485,99,8,bnb,syn-default-n200-s20002,200,6886,0.346,24,False,16424.741,2033215,0,0,18263398,True,False,8,24,order=degree; live-node limit 2000000 reached
+E1,default,20002,1000,4485,99,8,greedy,syn-default-n200-s20002,200,6886,0.346,24,False,1.349,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20002,1000,4485,99,8,greedy-natural,syn-default-n200-s20002,200,6886,0.346,27,False,1.198,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20003,1000,4491,98,9,backtracking,syn-default-n200-s20003,200,6915,0.3475,24,False,60006.118,4327424,4327398,0,38946695,True,False,9,24,order=degree; timeout while testing m=9
+E1,default,20003,1000,4491,98,9,bnb,syn-default-n200-s20003,200,6915,0.3475,24,False,16486.478,2069980,0,0,20628331,True,False,9,24,order=degree; live-node limit 2000000 reached
+E1,default,20003,1000,4491,98,9,greedy,syn-default-n200-s20003,200,6915,0.3475,24,False,1.308,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20003,1000,4491,98,9,greedy-natural,syn-default-n200-s20003,200,6915,0.3475,27,False,1.194,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20004,1000,4460,102,9,backtracking,syn-default-n200-s20004,200,6815,0.3425,24,False,60001.491,4387840,4387807,0,39490426,True,False,9,24,order=degree; timeout while testing m=9
+E1,default,20004,1000,4460,102,9,bnb,syn-default-n200-s20004,200,6815,0.3425,24,False,16567.896,2012342,0,0,20110643,True,False,9,24,order=degree; live-node limit 2000000 reached
+E1,default,20004,1000,4460,102,9,greedy,syn-default-n200-s20004,200,6815,0.3425,24,False,1.368,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20004,1000,4460,102,9,greedy-natural,syn-default-n200-s20004,200,6815,0.3425,27,False,1.247,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20005,1000,4448,96,9,backtracking,syn-default-n200-s20005,200,6858,0.3446,23,False,60004.661,4391936,4391906,0,39527304,True,False,9,23,order=degree; timeout while testing m=9
+E1,default,20005,1000,4448,96,9,bnb,syn-default-n200-s20005,200,6858,0.3446,23,False,16886.333,2013744,0,0,20123609,True,False,9,23,order=degree; live-node limit 2000000 reached
+E1,default,20005,1000,4448,96,9,greedy,syn-default-n200-s20005,200,6858,0.3446,23,False,1.33,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,default,20005,1000,4448,96,9,greedy-natural,syn-default-n200-s20005,200,6858,0.3446,27,False,1.24,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1001,50,147,9,9,backtracking,syn-low-n10-s1001,10,44,0.9778,9,True,0.414,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1001,50,147,9,9,bnb,syn-low-n10-s1001,10,44,0.9778,9,True,0.413,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1001,50,147,9,9,brute,syn-low-n10-s1001,10,44,0.9778,9,False,60001.482,95379456,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,low,1001,50,147,9,9,greedy,syn-low-n10-s1001,10,44,0.9778,9,False,0.03,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1001,50,147,9,9,greedy-natural,syn-low-n10-s1001,10,44,0.9778,9,False,0.026,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1002,50,138,9,9,backtracking,syn-low-n10-s1002,10,43,0.9556,9,True,0.37,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1002,50,138,9,9,bnb,syn-low-n10-s1002,10,43,0.9556,9,True,0.342,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1002,50,138,9,9,brute,syn-low-n10-s1002,10,43,0.9556,9,False,60001.303,94638080,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,low,1002,50,138,9,9,greedy,syn-low-n10-s1002,10,43,0.9556,9,False,0.031,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1002,50,138,9,9,greedy-natural,syn-low-n10-s1002,10,43,0.9556,9,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1003,50,151,9,9,backtracking,syn-low-n10-s1003,10,43,0.9556,9,True,0.375,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1003,50,151,9,9,bnb,syn-low-n10-s1003,10,43,0.9556,9,True,0.349,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1003,50,151,9,9,brute,syn-low-n10-s1003,10,43,0.9556,9,False,60001.049,95195136,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,low,1003,50,151,9,9,greedy,syn-low-n10-s1003,10,43,0.9556,9,False,0.03,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1003,50,151,9,9,greedy-natural,syn-low-n10-s1003,10,43,0.9556,9,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1004,50,149,9,9,backtracking,syn-low-n10-s1004,10,44,0.9778,9,True,0.651,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1004,50,149,9,9,bnb,syn-low-n10-s1004,10,44,0.9778,9,True,0.404,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,1004,50,149,9,9,brute,syn-low-n10-s1004,10,44,0.9778,9,False,60001.484,95313920,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,low,1004,50,149,9,9,greedy,syn-low-n10-s1004,10,44,0.9778,9,False,0.03,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1004,50,149,9,9,greedy-natural,syn-low-n10-s1004,10,44,0.9778,9,False,0.025,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1005,50,156,9,10,backtracking,syn-low-n10-s1005,10,45,1.0,10,True,0.145,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1005,50,156,9,10,bnb,syn-low-n10-s1005,10,45,1.0,10,True,0.125,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1005,50,156,9,10,brute,syn-low-n10-s1005,10,45,1.0,10,False,60000.325,95817728,0,0,0,True,False,7,,timeout; reporting greedy fallback coloring
+E1,low,1005,50,156,9,10,greedy,syn-low-n10-s1005,10,45,1.0,10,False,0.029,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1005,50,156,9,10,greedy-natural,syn-low-n10-s1005,10,45,1.0,10,False,0.024,10,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1501,75,232,14,10,backtracking,syn-low-n15-s1501,15,95,0.9048,10,True,1.841,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1501,75,232,14,10,bnb,syn-low-n15-s1501,15,95,0.9048,10,True,1.802,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1501,75,232,14,10,greedy,syn-low-n15-s1501,15,95,0.9048,10,False,0.043,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1501,75,232,14,10,greedy-natural,syn-low-n15-s1501,15,95,0.9048,11,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1502,75,228,14,11,backtracking,syn-low-n15-s1502,15,98,0.9333,11,True,1.282,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,1502,75,228,14,11,bnb,syn-low-n15-s1502,15,98,0.9333,11,True,1.258,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,1502,75,228,14,11,greedy,syn-low-n15-s1502,15,98,0.9333,11,False,0.046,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1502,75,228,14,11,greedy-natural,syn-low-n15-s1502,15,98,0.9333,11,False,0.054,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1503,75,222,14,10,backtracking,syn-low-n15-s1503,15,95,0.9048,10,True,1.312,19,4,0,135,False,False,10,11,order=degree; found m=10
+E1,low,1503,75,222,14,10,bnb,syn-low-n15-s1503,15,95,0.9048,10,True,1.256,19,0,7,152,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,1503,75,222,14,10,greedy,syn-low-n15-s1503,15,95,0.9048,11,False,0.046,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1503,75,222,14,10,greedy-natural,syn-low-n15-s1503,15,95,0.9048,11,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1504,75,229,14,11,backtracking,syn-low-n15-s1504,15,96,0.9143,11,True,1.116,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,1504,75,229,14,11,bnb,syn-low-n15-s1504,15,96,0.9143,11,True,1.072,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,1504,75,229,14,11,greedy,syn-low-n15-s1504,15,96,0.9143,11,False,0.045,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1504,75,229,14,11,greedy-natural,syn-low-n15-s1504,15,96,0.9143,11,False,0.036,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1505,75,220,14,10,backtracking,syn-low-n15-s1505,15,93,0.8857,10,True,1.14,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1505,75,220,14,10,bnb,syn-low-n15-s1505,15,93,0.8857,10,True,1.083,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,1505,75,220,14,10,greedy,syn-low-n15-s1505,15,93,0.8857,10,False,0.046,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,1505,75,220,14,10,greedy-natural,syn-low-n15-s1505,15,93,0.8857,11,False,0.037,15,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2001,100,297,18,9,backtracking,syn-low-n20-s2001,20,151,0.7947,9,True,1.535,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,2001,100,297,18,9,bnb,syn-low-n20-s2001,20,151,0.7947,9,True,1.51,0,0,0,0,False,False,9,9,"order=degree; LB = UB, greedy already optimal"
+E1,low,2001,100,297,18,9,greedy,syn-low-n20-s2001,20,151,0.7947,9,False,0.058,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2001,100,297,18,9,greedy-natural,syn-low-n20-s2001,20,151,0.7947,10,False,0.05,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2002,100,311,19,12,backtracking,syn-low-n20-s2002,20,155,0.8158,12,True,2.152,0,0,0,0,False,False,12,12,"order=degree; LB = UB, greedy already optimal"
+E1,low,2002,100,311,19,12,bnb,syn-low-n20-s2002,20,155,0.8158,12,True,2.077,0,0,0,0,False,False,12,12,"order=degree; LB = UB, greedy already optimal"
+E1,low,2002,100,311,19,12,greedy,syn-low-n20-s2002,20,155,0.8158,12,False,0.061,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2002,100,311,19,12,greedy-natural,syn-low-n20-s2002,20,155,0.8158,12,False,0.049,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2003,100,316,19,11,backtracking,syn-low-n20-s2003,20,164,0.8632,11,True,2.196,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,2003,100,316,19,11,bnb,syn-low-n20-s2003,20,164,0.8632,11,True,2.177,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,2003,100,316,19,11,greedy,syn-low-n20-s2003,20,164,0.8632,11,False,0.07,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2003,100,316,19,11,greedy-natural,syn-low-n20-s2003,20,164,0.8632,11,False,0.051,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2004,100,307,18,11,backtracking,syn-low-n20-s2004,20,162,0.8526,11,True,2.064,27,7,0,193,False,False,11,12,order=degree; found m=11
+E1,low,2004,100,307,18,11,bnb,syn-low-n20-s2004,20,162,0.8526,11,True,2.042,27,0,18,258,False,False,11,12,order=degree; goal node popped (optimal)
+E1,low,2004,100,307,18,11,greedy,syn-low-n20-s2004,20,162,0.8526,12,False,0.062,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2004,100,307,18,11,greedy-natural,syn-low-n20-s2004,20,162,0.8526,11,False,0.048,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2005,100,274,19,10,backtracking,syn-low-n20-s2005,20,153,0.8053,10,True,1.68,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,2005,100,274,19,10,bnb,syn-low-n20-s2005,20,153,0.8053,10,True,1.653,0,0,0,0,False,False,10,10,"order=degree; LB = UB, greedy already optimal"
+E1,low,2005,100,274,19,10,greedy,syn-low-n20-s2005,20,153,0.8053,10,False,0.059,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2005,100,274,19,10,greedy-natural,syn-low-n20-s2005,20,153,0.8053,12,False,0.051,20,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2501,125,390,23,12,backtracking,syn-low-n25-s2501,25,243,0.81,12,True,3.299,35,10,0,274,False,False,12,13,order=degree; found m=12
+E1,low,2501,125,390,23,12,bnb,syn-low-n25-s2501,25,243,0.81,12,True,3.209,35,0,20,359,False,False,12,13,order=degree; goal node popped (optimal)
+E1,low,2501,125,390,23,12,greedy,syn-low-n25-s2501,25,243,0.81,13,False,0.079,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2501,125,390,23,12,greedy-natural,syn-low-n25-s2501,25,243,0.81,14,False,0.067,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2502,125,377,23,11,backtracking,syn-low-n25-s2502,25,231,0.77,11,True,2.734,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,2502,125,377,23,11,bnb,syn-low-n25-s2502,25,231,0.77,11,True,2.72,0,0,0,0,False,False,11,11,"order=degree; LB = UB, greedy already optimal"
+E1,low,2502,125,377,23,11,greedy,syn-low-n25-s2502,25,231,0.77,11,False,0.079,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2502,125,377,23,11,greedy-natural,syn-low-n25-s2502,25,231,0.77,12,False,0.063,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2503,125,373,22,10,backtracking,syn-low-n25-s2503,25,214,0.7133,10,True,2.992,104,79,0,936,False,False,10,11,order=degree; found m=10
+E1,low,2503,125,373,22,10,bnb,syn-low-n25-s2503,25,214,0.7133,10,True,2.81,104,0,87,1078,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,2503,125,373,22,10,greedy,syn-low-n25-s2503,25,214,0.7133,11,False,0.076,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2503,125,373,22,10,greedy-natural,syn-low-n25-s2503,25,214,0.7133,11,False,0.063,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2504,125,370,22,9,backtracking,syn-low-n25-s2504,25,229,0.7633,11,False,60004.239,9474048,9474036,0,85266382,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,2504,125,370,22,9,bnb,syn-low-n25-s2504,25,229,0.7633,10,True,4.268,390,0,29,3771,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,2504,125,370,22,9,greedy,syn-low-n25-s2504,25,229,0.7633,11,False,0.089,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2504,125,370,22,9,greedy-natural,syn-low-n25-s2504,25,229,0.7633,12,False,0.077,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2505,125,374,23,12,backtracking,syn-low-n25-s2505,25,232,0.7733,12,True,3.217,0,0,0,0,False,False,12,12,"order=degree; LB = UB, greedy already optimal"
+E1,low,2505,125,374,23,12,bnb,syn-low-n25-s2505,25,232,0.7733,12,True,3.188,0,0,0,0,False,False,12,12,"order=degree; LB = UB, greedy already optimal"
+E1,low,2505,125,374,23,12,greedy,syn-low-n25-s2505,25,232,0.7733,12,False,0.106,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,2505,125,374,23,12,greedy-natural,syn-low-n25-s2505,25,232,0.7733,14,False,0.067,25,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3001,150,439,25,9,backtracking,syn-low-n30-s3001,30,289,0.6644,11,False,60004.63,9334784,9334769,0,84012991,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,3001,150,439,25,9,bnb,syn-low-n30-s3001,30,289,0.6644,10,True,3.237,60,0,15,548,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,3001,150,439,25,9,greedy,syn-low-n30-s3001,30,289,0.6644,11,False,0.094,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3001,150,439,25,9,greedy-natural,syn-low-n30-s3001,30,289,0.6644,12,False,0.076,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3002,150,454,26,9,backtracking,syn-low-n30-s3002,30,297,0.6828,11,False,60002.731,9139200,9139187,0,82252743,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,3002,150,454,26,9,bnb,syn-low-n30-s3002,30,297,0.6828,10,True,3.772,126,0,23,1186,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,3002,150,454,26,9,greedy,syn-low-n30-s3002,30,297,0.6828,11,False,0.092,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3002,150,454,26,9,greedy-natural,syn-low-n30-s3002,30,297,0.6828,13,False,0.108,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3003,150,445,24,9,backtracking,syn-low-n30-s3003,30,289,0.6644,11,False,60004.179,9175040,9175023,0,82575295,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,3003,150,445,24,9,bnb,syn-low-n30-s3003,30,289,0.6644,10,True,4.172,284,0,26,2751,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,3003,150,445,24,9,greedy,syn-low-n30-s3003,30,289,0.6644,11,False,0.097,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3003,150,445,24,9,greedy-natural,syn-low-n30-s3003,30,289,0.6644,13,False,0.081,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3004,150,458,26,8,backtracking,syn-low-n30-s3004,30,298,0.6851,11,False,60001.373,10314656,10314640,0,84026558,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,3004,150,458,26,8,bnb,syn-low-n30-s3004,30,298,0.6851,10,True,17.286,2767,0,55,27421,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,3004,150,458,26,8,greedy,syn-low-n30-s3004,30,298,0.6851,11,False,0.098,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3004,150,458,26,8,greedy-natural,syn-low-n30-s3004,30,298,0.6851,11,False,0.081,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3005,150,468,26,9,backtracking,syn-low-n30-s3005,30,302,0.6943,12,False,60000.058,9256960,9256950,0,83312602,True,False,9,12,order=degree; timeout while testing m=9
+E1,low,3005,150,468,26,9,bnb,syn-low-n30-s3005,30,302,0.6943,11,True,9.362,1134,0,4,12179,False,False,11,12,order=degree; goal node popped (optimal)
+E1,low,3005,150,468,26,9,greedy,syn-low-n30-s3005,30,302,0.6943,12,False,0.098,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,3005,150,468,26,9,greedy-natural,syn-low-n30-s3005,30,302,0.6943,14,False,0.084,30,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4001,200,606,32,9,backtracking,syn-low-n40-s4001,40,462,0.5923,12,False,60001.207,8203264,8203244,0,73829299,True,False,9,12,order=degree; timeout while testing m=9
+E1,low,4001,200,606,32,9,bnb,syn-low-n40-s4001,40,462,0.5923,10,True,1916.366,238962,0,92606,2623500,False,False,10,12,order=degree; goal node popped (optimal)
+E1,low,4001,200,606,32,9,greedy,syn-low-n40-s4001,40,462,0.5923,12,False,0.151,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4001,200,606,32,9,greedy-natural,syn-low-n40-s4001,40,462,0.5923,13,False,0.114,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4002,200,586,29,8,backtracking,syn-low-n40-s4002,40,438,0.5615,12,False,60002.437,9300992,9300980,0,74407893,True,False,8,12,order=degree; timeout while testing m=8
+E1,low,4002,200,586,29,8,bnb,syn-low-n40-s4002,40,438,0.5615,10,True,546.843,70216,0,3,698709,False,False,10,12,order=degree; goal node popped (optimal)
+E1,low,4002,200,586,29,8,greedy,syn-low-n40-s4002,40,438,0.5615,12,False,0.132,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4002,200,586,29,8,greedy-natural,syn-low-n40-s4002,40,438,0.5615,13,False,0.109,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4003,200,609,29,9,backtracking,syn-low-n40-s4003,40,444,0.5692,11,False,60001.779,8545280,8545256,0,76907423,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,4003,200,609,29,9,bnb,syn-low-n40-s4003,40,444,0.5692,10,True,13.693,1879,0,14,18635,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,4003,200,609,29,9,greedy,syn-low-n40-s4003,40,444,0.5692,11,False,0.131,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4003,200,609,29,9,greedy-natural,syn-low-n40-s4003,40,444,0.5692,15,False,0.111,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4004,200,588,30,9,backtracking,syn-low-n40-s4004,40,437,0.5603,13,False,60003.004,8827904,8827885,0,79451058,True,False,9,13,order=degree; timeout while testing m=9
+E1,low,4004,200,588,30,9,bnb,syn-low-n40-s4004,40,437,0.5603,10,True,8.196,846,0,2,8361,False,False,10,13,order=degree; goal node popped (optimal)
+E1,low,4004,200,588,30,9,greedy,syn-low-n40-s4004,40,437,0.5603,13,False,0.13,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4004,200,588,30,9,greedy-natural,syn-low-n40-s4004,40,437,0.5603,14,False,0.11,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4005,200,598,28,10,backtracking,syn-low-n40-s4005,40,436,0.559,13,False,60000.951,7803904,7803880,0,78038935,True,False,10,13,order=degree; timeout while testing m=10
+E1,low,4005,200,598,28,10,bnb,syn-low-n40-s4005,40,436,0.559,10,True,354.85,62306,0,2,683584,False,False,10,13,order=degree; goal node popped (optimal)
+E1,low,4005,200,598,28,10,greedy,syn-low-n40-s4005,40,436,0.559,13,False,0.129,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,4005,200,598,28,10,greedy-natural,syn-low-n40-s4005,40,436,0.559,14,False,0.111,40,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5001,250,749,33,8,backtracking,syn-low-n50-s5001,50,597,0.4873,11,False,60008.307,9463808,9463795,0,75710421,True,False,8,11,order=degree; timeout while testing m=8
+E1,low,5001,250,749,33,8,bnb,syn-low-n50-s5001,50,597,0.4873,10,True,707.547,123950,0,11,1230251,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,5001,250,749,33,8,greedy,syn-low-n50-s5001,50,597,0.4873,11,False,0.167,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5001,250,749,33,8,greedy-natural,syn-low-n50-s5001,50,597,0.4873,12,False,0.144,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5002,250,755,35,8,backtracking,syn-low-n50-s5002,50,623,0.5086,12,False,60002.779,8998912,8998898,0,71991246,True,False,8,12,order=degree; timeout while testing m=8
+E1,low,5002,250,755,35,8,bnb,syn-low-n50-s5002,50,623,0.5086,10,True,533.334,93561,0,591,931050,False,False,10,12,order=degree; goal node popped (optimal)
+E1,low,5002,250,755,35,8,greedy,syn-low-n50-s5002,50,623,0.5086,12,False,0.17,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5002,250,755,35,8,greedy-natural,syn-low-n50-s5002,50,623,0.5086,13,False,0.146,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5003,250,759,34,8,backtracking,syn-low-n50-s5003,50,627,0.5118,13,False,60000.385,8696832,8696814,0,69574586,True,False,8,13,order=degree; timeout while testing m=8
+E1,low,5003,250,759,34,8,bnb,syn-low-n50-s5003,50,627,0.5118,10,True,373.897,61248,0,3,610888,False,False,10,13,order=degree; goal node popped (optimal)
+E1,low,5003,250,759,34,8,greedy,syn-low-n50-s5003,50,627,0.5118,13,False,0.174,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5003,250,759,34,8,greedy-natural,syn-low-n50-s5003,50,627,0.5118,13,False,0.147,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5004,250,755,34,9,backtracking,syn-low-n50-s5004,50,598,0.4882,12,False,60003.865,6823936,6823922,0,61415370,True,False,9,12,order=degree; timeout while testing m=9
+E1,low,5004,250,755,34,9,bnb,syn-low-n50-s5004,50,598,0.4882,10,True,297.098,34815,0,3,375915,False,False,10,12,order=degree; goal node popped (optimal)
+E1,low,5004,250,755,34,9,greedy,syn-low-n50-s5004,50,598,0.4882,12,False,0.168,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5004,250,755,34,9,greedy-natural,syn-low-n50-s5004,50,598,0.4882,14,False,0.144,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5005,250,741,35,9,backtracking,syn-low-n50-s5005,50,614,0.5012,11,False,60001.904,6291456,6291442,0,56623046,True,False,9,11,order=degree; timeout while testing m=9
+E1,low,5005,250,741,35,9,bnb,syn-low-n50-s5005,50,614,0.5012,10,True,2447.276,439352,0,9,4363796,False,False,10,11,order=degree; goal node popped (optimal)
+E1,low,5005,250,741,35,9,greedy,syn-low-n50-s5005,50,614,0.5012,11,False,0.17,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,5005,250,741,35,9,greedy-natural,syn-low-n50-s5005,50,614,0.5012,14,False,0.148,50,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7501,375,1094,41,7,backtracking,syn-low-n75-s7501,75,931,0.3355,12,False,60003.432,7534592,7534568,0,52742070,True,False,7,12,order=degree; timeout while testing m=7
+E1,low,7501,375,1094,41,7,bnb,syn-low-n75-s7501,75,931,0.3355,12,False,16011.931,2091040,0,0,18697068,True,False,8,12,order=degree; live-node limit 2000000 reached
+E1,low,7501,375,1094,41,7,greedy,syn-low-n75-s7501,75,931,0.3355,12,False,0.259,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7501,375,1094,41,7,greedy-natural,syn-low-n75-s7501,75,931,0.3355,13,False,0.229,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7502,375,1121,38,7,backtracking,syn-low-n75-s7502,75,991,0.3571,13,False,60005.633,7377920,7377903,0,51645396,True,False,7,13,order=degree; timeout while testing m=7
+E1,low,7502,375,1121,38,7,bnb,syn-low-n75-s7502,75,991,0.3571,13,False,20795.084,2110474,0,0,18861707,True,False,8,13,order=degree; live-node limit 2000000 reached
+E1,low,7502,375,1121,38,7,greedy,syn-low-n75-s7502,75,991,0.3571,13,False,0.265,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7502,375,1121,38,7,greedy-natural,syn-low-n75-s7502,75,991,0.3571,14,False,0.239,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7503,375,1143,45,7,backtracking,syn-low-n75-s7503,75,1031,0.3715,13,False,60008.598,7406592,7406575,0,51846096,True,False,7,13,order=degree; timeout while testing m=7
+E1,low,7503,375,1143,45,7,bnb,syn-low-n75-s7503,75,1031,0.3715,13,False,18785.902,2068527,0,0,18539233,True,False,8,13,order=degree; live-node limit 2000000 reached
+E1,low,7503,375,1143,45,7,greedy,syn-low-n75-s7503,75,1031,0.3715,13,False,0.273,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7503,375,1143,45,7,greedy-natural,syn-low-n75-s7503,75,1031,0.3715,14,False,0.224,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7504,375,1121,42,7,backtracking,syn-low-n75-s7504,75,994,0.3582,12,False,60007.893,7834624,7834608,0,54842323,True,False,7,12,order=degree; timeout while testing m=7
+E1,low,7504,375,1121,42,7,bnb,syn-low-n75-s7504,75,994,0.3582,12,False,16811.236,2090945,0,0,19610370,True,False,9,12,order=degree; live-node limit 2000000 reached
+E1,low,7504,375,1121,42,7,greedy,syn-low-n75-s7504,75,994,0.3582,12,False,0.264,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7504,375,1121,42,7,greedy-natural,syn-low-n75-s7504,75,994,0.3582,14,False,0.224,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7505,375,1105,37,7,backtracking,syn-low-n75-s7505,75,971,0.3499,12,False,60003.088,8384512,8384483,0,58691503,True,False,7,12,order=degree; timeout while testing m=7
+E1,low,7505,375,1105,37,7,bnb,syn-low-n75-s7505,75,971,0.3499,12,False,17209.501,2133012,0,0,18731407,True,False,8,12,order=degree; live-node limit 2000000 reached
+E1,low,7505,375,1105,37,7,greedy,syn-low-n75-s7505,75,971,0.3499,12,False,0.258,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,7505,375,1105,37,7,greedy-natural,syn-low-n75-s7505,75,971,0.3499,15,False,0.349,75,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10001,500,1507,41,6,backtracking,syn-low-n100-s10001,100,1428,0.2885,13,False,60007.655,8634368,8634350,0,51806168,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,10001,500,1507,41,6,bnb,syn-low-n100-s10001,100,1428,0.2885,13,False,15735.644,2014181,0,0,16097571,True,False,7,13,order=degree; live-node limit 2000000 reached
+E1,low,10001,500,1507,41,6,greedy,syn-low-n100-s10001,100,1428,0.2885,13,False,0.378,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10001,500,1507,41,6,greedy-natural,syn-low-n100-s10001,100,1428,0.2885,15,False,0.311,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10002,500,1498,48,7,backtracking,syn-low-n100-s10002,100,1418,0.2865,12,False,60002.013,7544832,7544805,0,52813748,True,False,7,12,order=degree; timeout while testing m=7
+E1,low,10002,500,1498,48,7,bnb,syn-low-n100-s10002,100,1418,0.2865,12,False,17243.521,2203995,0,0,18161257,True,False,8,12,order=degree; live-node limit 2000000 reached
+E1,low,10002,500,1498,48,7,greedy,syn-low-n100-s10002,100,1418,0.2865,12,False,0.358,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10002,500,1498,48,7,greedy-natural,syn-low-n100-s10002,100,1418,0.2865,15,False,0.312,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10003,500,1502,42,7,backtracking,syn-low-n100-s10003,100,1392,0.2812,13,False,60001.629,7601152,7601132,0,53207996,True,False,7,13,order=degree; timeout while testing m=7
+E1,low,10003,500,1502,42,7,bnb,syn-low-n100-s10003,100,1392,0.2812,13,False,15866.862,2031158,0,0,16399015,True,False,8,13,order=degree; live-node limit 2000000 reached
+E1,low,10003,500,1502,42,7,greedy,syn-low-n100-s10003,100,1392,0.2812,13,False,0.354,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10003,500,1502,42,7,greedy-natural,syn-low-n100-s10003,100,1392,0.2812,14,False,0.303,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10004,500,1501,43,7,backtracking,syn-low-n100-s10004,100,1418,0.2865,12,False,60005.461,7791616,7791588,0,54541236,True,False,7,12,order=degree; timeout while testing m=7
+E1,low,10004,500,1501,43,7,bnb,syn-low-n100-s10004,100,1418,0.2865,12,False,15294.484,2001184,0,0,16008157,True,False,7,12,order=degree; live-node limit 2000000 reached
+E1,low,10004,500,1501,43,7,greedy,syn-low-n100-s10004,100,1418,0.2865,12,False,0.363,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10004,500,1501,43,7,greedy-natural,syn-low-n100-s10004,100,1418,0.2865,13,False,0.307,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10005,500,1502,48,7,backtracking,syn-low-n100-s10005,100,1420,0.2869,13,False,60003.359,7701504,7701479,0,53910451,True,False,7,13,order=degree; timeout while testing m=7
+E1,low,10005,500,1502,48,7,bnb,syn-low-n100-s10005,100,1420,0.2869,13,False,15164.891,2004518,0,0,16031505,True,False,7,13,order=degree; live-node limit 2000000 reached
+E1,low,10005,500,1502,48,7,greedy,syn-low-n100-s10005,100,1420,0.2869,13,False,0.363,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,10005,500,1502,48,7,greedy-natural,syn-low-n100-s10005,100,1420,0.2869,14,False,0.307,100,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15001,750,2241,48,6,backtracking,syn-low-n150-s15001,150,2220,0.1987,13,False,60008.11,8238080,8238059,0,49428429,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,15001,750,2241,48,6,bnb,syn-low-n150-s15001,150,2220,0.1987,13,False,14867.131,2003707,0,0,14022065,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,15001,750,2241,48,6,greedy,syn-low-n150-s15001,150,2220,0.1987,13,False,0.558,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15001,750,2241,48,6,greedy-natural,syn-low-n150-s15001,150,2220,0.1987,14,False,0.477,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15002,750,2255,53,6,backtracking,syn-low-n150-s15002,150,2273,0.2034,12,False,60007.732,8102912,8102891,0,48617416,True,False,6,12,order=degree; timeout while testing m=6
+E1,low,15002,750,2255,53,6,bnb,syn-low-n150-s15002,150,2273,0.2034,12,False,14480.21,2001834,0,0,14010856,True,False,6,12,order=degree; live-node limit 2000000 reached
+E1,low,15002,750,2255,53,6,greedy,syn-low-n150-s15002,150,2273,0.2034,12,False,0.563,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15002,750,2255,53,6,greedy-natural,syn-low-n150-s15002,150,2273,0.2034,14,False,0.493,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15003,750,2258,56,6,backtracking,syn-low-n150-s15003,150,2277,0.2038,14,False,60000.224,8246272,8246245,0,49477557,True,False,6,14,order=degree; timeout while testing m=6
+E1,low,15003,750,2258,56,6,bnb,syn-low-n150-s15003,150,2277,0.2038,14,False,14887.335,2001731,0,0,14010310,True,False,6,14,order=degree; live-node limit 2000000 reached
+E1,low,15003,750,2258,56,6,greedy,syn-low-n150-s15003,150,2277,0.2038,14,False,0.579,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15003,750,2258,56,6,greedy-natural,syn-low-n150-s15003,150,2277,0.2038,14,False,0.473,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15004,750,2290,54,6,backtracking,syn-low-n150-s15004,150,2306,0.2064,13,False,60005.032,8005632,8005615,0,48033746,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,15004,750,2290,54,6,bnb,syn-low-n150-s15004,150,2306,0.2064,13,False,15389.927,2024814,0,0,14148471,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,15004,750,2290,54,6,greedy,syn-low-n150-s15004,150,2306,0.2064,13,False,0.577,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15004,750,2290,54,6,greedy-natural,syn-low-n150-s15004,150,2306,0.2064,14,False,0.479,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15005,750,2248,51,6,backtracking,syn-low-n150-s15005,150,2202,0.197,13,False,60001.546,8473600,8473571,0,50841525,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,15005,750,2248,51,6,bnb,syn-low-n150-s15005,150,2202,0.197,13,False,14539.071,2003584,0,0,14021454,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,15005,750,2248,51,6,greedy,syn-low-n150-s15005,150,2202,0.197,13,False,0.551,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,15005,750,2248,51,6,greedy-natural,syn-low-n150-s15005,150,2202,0.197,14,False,0.468,150,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20001,1000,2978,54,5,backtracking,syn-low-n200-s20001,200,3030,0.1523,13,False,60000.842,8929280,8929263,0,44646362,True,False,5,13,order=degree; timeout while testing m=5
+E1,low,20001,1000,2978,54,5,bnb,syn-low-n200-s20001,200,3030,0.1523,13,False,15005.694,2052624,0,0,12789178,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,20001,1000,2978,54,5,greedy,syn-low-n200-s20001,200,3030,0.1523,13,False,0.743,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20001,1000,2978,54,5,greedy-natural,syn-low-n200-s20001,200,3030,0.1523,14,False,0.633,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20002,1000,2997,49,5,backtracking,syn-low-n200-s20002,200,3051,0.1533,14,False,60003.776,9125888,9125872,0,45629403,True,False,5,14,order=degree; timeout while testing m=5
+E1,low,20002,1000,2997,49,5,bnb,syn-low-n200-s20002,200,3051,0.1533,14,False,15242.086,2022052,0,0,13550464,True,False,6,14,order=degree; live-node limit 2000000 reached
+E1,low,20002,1000,2997,49,5,greedy,syn-low-n200-s20002,200,3051,0.1533,14,False,0.751,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20002,1000,2997,49,5,greedy-natural,syn-low-n200-s20002,200,3051,0.1533,14,False,0.634,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20003,1000,3008,55,7,backtracking,syn-low-n200-s20003,200,3062,0.1539,13,False,60005.745,7420928,7420888,0,51946375,True,False,7,13,order=degree; timeout while testing m=7
+E1,low,20003,1000,3008,55,7,bnb,syn-low-n200-s20003,200,3062,0.1539,13,False,15562.616,2000923,0,0,16006366,True,False,7,13,order=degree; live-node limit 2000000 reached
+E1,low,20003,1000,3008,55,7,greedy,syn-low-n200-s20003,200,3062,0.1539,13,False,0.747,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20003,1000,3008,55,7,greedy-natural,syn-low-n200-s20003,200,3062,0.1539,15,False,0.659,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20004,1000,2946,54,6,backtracking,syn-low-n200-s20004,200,2916,0.1465,13,False,60001.592,8273920,8273897,0,49643454,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,20004,1000,2946,54,6,bnb,syn-low-n200-s20004,200,2916,0.1465,13,False,14975.136,2001406,0,0,14008218,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,20004,1000,2946,54,6,greedy,syn-low-n200-s20004,200,2916,0.1465,13,False,0.7,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20004,1000,2946,54,6,greedy-natural,syn-low-n200-s20004,200,2916,0.1465,15,False,0.688,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20005,1000,3040,60,6,backtracking,syn-low-n200-s20005,200,3156,0.1586,13,False,60005.422,8025088,8025063,0,48150458,True,False,6,13,order=degree; timeout while testing m=6
+E1,low,20005,1000,3040,60,6,bnb,syn-low-n200-s20005,200,3156,0.1586,13,False,14773.372,2015836,0,0,14094952,True,False,6,13,order=degree; live-node limit 2000000 reached
+E1,low,20005,1000,3040,60,6,greedy,syn-low-n200-s20005,200,3156,0.1586,13,False,0.751,200,0,0,0,False,False,,,heuristic; optimality not checked
+E1,low,20005,1000,3040,60,6,greedy-natural,syn-low-n200-s20005,200,3156,0.1586,15,False,0.641,200,0,0,0,False,False,,,heuristic; optimality not checked
