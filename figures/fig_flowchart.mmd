@@ -1,0 +1,6 @@
+flowchart TD
+    A["Data pendaftaran (CSV sintetis / benchmark Toronto)"] --> B["Pembentukan graf konflik"]
+    B --> C["Batas bawah (klik) dan batas atas (greedy Welsh-Powell)"]
+    C --> D["Algoritma: brute force, greedy, backtracking, branch and bound"]
+    D --> E["Validasi pewarnaan (tidak ada bentrok)"]
+    E --> F["Evaluasi: jumlah slot, waktu, simpul diekspansi, timeout"]
