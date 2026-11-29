@@ -1,0 +1,20 @@
+date            : 2026-11-27 10:51:24
+cpu             : AMD Ryzen 7 5800HS with Radeon Graphics
+logical cpus    : 16
+ram (GB)        : 15.4
+os              : Windows-11-10.0.26200-SP0
+python          : 3.12.10 (CPython)
+matplotlib      : 3.11.2
+worker processes: 4 (each run is single-threaded; runs execute in parallel)
+E1 sizes        : [10, 15, 20, 25, 30, 40, 50, 75, 100, 150, 200]
+E1 settings     : {'default': (3, 6), 'low': (2, 4)} courses per student, students = 5 x n
+E1 seeds        : 5 per (setting, n); seed = 100*n + s, s = 1..5
+timeout E0/E1   : 60.0 s per run
+timeout E2/E3   : 300.0 s per exact run
+B&B max live    : 2,000,000 nodes
+brute force     : only n <= 10
+wall time e0      : 0.7 s (0.0 min)
+wall time e1      : 1316.6 s (21.9 min)
+wall time e2      : 606.5 s (10.1 min)
+wall time e3      : 2.7 s (0.0 min)
+wall time total   : 1926.6 s (32.1 min)

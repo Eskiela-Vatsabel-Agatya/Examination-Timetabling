@@ -1,0 +1,6 @@
+--- run started 2026-11-27 10:51:24  --only e0,e1,e2,e3
+wall time e0      : 0.7 s (0.0 min)
+wall time e1      : 1316.6 s (21.9 min)
+wall time e2      : 606.5 s (10.1 min)
+wall time e3      : 2.7 s (0.0 min)
+wall time total   : 1926.6 s (32.1 min)
