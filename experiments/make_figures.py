@@ -142,7 +142,7 @@ def fig_runtime(agg, timeout_ms):
                         mfc="white" if hollow else st["color"], mew=0.9, zorder=3)
         ax.axhline(timeout_ms, color=INK2, lw=0.8, ls=(0, (4, 2)), zorder=1)
         ax.text(max(int(r["n"]) for r in agg), timeout_ms * 1.35,
-                f"batas waktu {timeout_ms / 1000:.0f} s", color=INK2, fontsize=6, ha="right")
+                f"batas waktu {timeout_ms / 1000:.0f} detik", color=INK2, fontsize=6, ha="right")
         _mem_note(ax, s, agg, "mean_time_ms")
         ax.set_yscale("log")
         ax.set_ylabel("Waktu rata-rata (ms, log)")
@@ -151,7 +151,7 @@ def fig_runtime(agg, timeout_ms):
     axes[-1].set_xlabel("Jumlah mata kuliah (n)")
     _n_ticks(axes[-1], agg)
     extra = [Line2D([], [], color=INK2, marker="o", mfc="white", ls="",
-                    label="≥1 run timeout")]
+                    label="≥1 percobaan timeout")]
     fig.legend(handles=legend_handles(ORDER, extra), loc="lower center", ncol=3,
                bbox_to_anchor=(0.5, -0.02), handlelength=2.2, columnspacing=1.0)
     fig.tight_layout(rect=(0, 0.09, 1, 1))
@@ -206,7 +206,7 @@ def fig_nodes(agg):
         ax.set_title(SETTING_TITLE[s], loc="left")
     axes[-1].set_xlabel("Jumlah mata kuliah (n)")
     _n_ticks(axes[-1], agg)
-    extra = [Line2D([], [], color=INK2, marker="o", mfc="white", ls="", label="≥1 run timeout")]
+    extra = [Line2D([], [], color=INK2, marker="o", mfc="white", ls="", label="≥1 percobaan timeout")]
     fig.legend(handles=legend_handles(algos, extra), loc="lower center", ncol=3,
                bbox_to_anchor=(0.5, -0.02), handlelength=2.2)
     fig.tight_layout(rect=(0, 0.07, 1, 1))
@@ -359,14 +359,14 @@ FLOW = [
     ("Batas bawah (klik) dan\nbatas atas (greedy Welsh–Powell)", "#eef4fc"),
     ("Algoritma: brute force, greedy,\nbacktracking, branch and bound", "#fdf0e9"),
     ("Validasi pewarnaan\n(tidak ada bentrok)", "#fdf0e9"),
-    ("Evaluasi: jumlah slot, waktu,\nsimpul diekspansi, timeout", "#e8f7f2"),
+    ("Evaluasi: jumlah slot, waktu, simpul\ndiekspansi, penyebab berhenti", "#e8f7f2"),
 ]
 MERMAID = """flowchart TD
     A["Data pendaftaran (CSV sintetis / benchmark Toronto)"] --> B["Pembentukan graf konflik"]
     B --> C["Batas bawah (klik) dan batas atas (greedy Welsh-Powell)"]
     C --> D["Algoritma: brute force, greedy, backtracking, branch and bound"]
     D --> E["Validasi pewarnaan (tidak ada bentrok)"]
-    E --> F["Evaluasi: jumlah slot, waktu, simpul diekspansi, timeout"]
+    E --> F["Evaluasi: jumlah slot, waktu, simpul diekspansi, penyebab berhenti"]
 """
 
 
