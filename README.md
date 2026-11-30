@@ -15,7 +15,7 @@ Teknologi Informasi dan Sains Data, Universitas Sebelas Maret.
 | 2 | Nesya Saphira Ramadhani | L0125058 |
 | 3 | Ayu Atikah Azhar | L0125127 |
 
-- Repositori: `[REPO_URL]`
+- Repositori: `https://github.com/Eskiela-Vatsabel-Agatya/DAA-Project`
 - Jurnal tujuan: **ITSmart: Jurnal Ilmiah Teknologi dan Informasi**, https://jurnal.uns.ac.id/itsmart
 
 ---
