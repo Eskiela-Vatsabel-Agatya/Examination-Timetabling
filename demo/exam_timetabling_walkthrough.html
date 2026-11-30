@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exam timetabling walkthrough</title>
+<title>Penjadwalan ujian: dari data ke jadwal</title>
 <style>
 :root{
   --bg:#ffffff;--surface-1:#f5f4ef;--text-primary:#1f1e1d;--text-secondary:#5f5e5a;
@@ -35,12 +35,12 @@ button:active{transform:scale(.98)}
 </head>
 <body>
 <div class="wrap">
-<h1>Exam timetabling as graph coloring</h1>
-<p class="sub">Step through how enrollment data becomes a clash-free exam schedule.</p>
+<h1>Penjadwalan ujian sebagai pewarnaan graf</h1>
+<p class="sub">Ikuti langkah demi langkah bagaimana data pendaftaran menjadi jadwal ujian tanpa bentrok.</p>
 <div class="row">
   <div>
     <table class="d">
-      <tr><th>Student</th><th>Takes</th></tr>
+      <tr><th>Mahasiswa</th><th>Mengambil</th></tr>
       <tr><td>Ani</td><td>ALG, BD</td></tr>
       <tr><td>Budi</td><td>BD, KAL</td></tr>
       <tr><td>Cici</td><td>KAL, FIS</td></tr>
@@ -50,14 +50,14 @@ button:active{transform:scale(.98)}
     <p style="font-size:12px;color:var(--text-secondary);margin:8px 0 0;line-height:1.5">ALG Algoritma, BD Basis Data, KAL Kalkulus, FIS Fisika, WEB Pemrograman Web</p>
   </div>
   <div>
-    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Conflict graph of five courses</title><desc>Five course nodes in a ring; lines connect courses that share a student</desc></svg>
+    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Graf konflik lima mata kuliah</title><desc>Lima simpul mata kuliah membentuk cincin; sisi menghubungkan mata kuliah yang diambil mahasiswa yang sama</desc></svg>
   </div>
 </div>
 <div id="slots" style="margin:12px 0 4px"></div>
 <p id="cap" style="font-size:15px;line-height:1.6;margin:8px 0 12px;min-height:48px"></p>
 <div style="display:flex;align-items:center;gap:10px">
-  <button id="back">Back</button>
-  <button id="next">Next</button>
+  <button id="back">Mundur</button>
+  <button id="next">Maju</button>
   <span id="ind" style="font-size:13px;color:var(--text-secondary)"></span>
 </div>
 </div>
@@ -66,15 +66,15 @@ var N={ALG:[170,40],BD:[256,102],KAL:[223,203],FIS:[117,203],WEB:[84,102]};
 var E=[['ALG','BD','Ani',228,62,'start'],['BD','KAL','Budi',254,160,'start'],['KAL','FIS','Cici',170,242,'middle'],['FIS','WEB','Eka',90,160,'end'],['WEB','ALG','Dedi',112,62,'end']];
 var F={1:['#9FE1CB','#0F6E56','#04342C'],2:['#CECBF6','#534AB7','#26215C'],3:['#F5C4B3','#993C1D','#4A1B0C']};
 var S=[
-{c:'The program reads the CSV: which student takes which course. Nothing is scheduled yet.',e:0,a:{}},
-{c:'Two courses that share a student get a line between them. A line means: these two cannot be at the same time.',e:1,a:{}},
-{c:'A bad attempt: put ALG and BD in the same slot. Ani takes both, so Ani has two exams at once. The red line is the clash.',e:1,a:{ALG:1,BD:1},x:'ALG-BD'},
-{c:'Now the real program (greedy). It takes ALG first. No neighbor has a slot yet, so ALG gets Slot 1.',e:1,a:{ALG:1},cur:'ALG'},
-{c:'BD is connected to ALG, which is in Slot 1, so BD cannot use Slot 1. It gets Slot 2.',e:1,a:{ALG:1,BD:2},cur:'BD'},
-{c:'KAL is connected only to BD (Slot 2) and FIS (not placed yet). Slot 1 is free, so KAL joins ALG in Slot 1.',e:1,a:{ALG:1,BD:2,KAL:1},cur:'KAL'},
-{c:'FIS is connected to KAL (Slot 1), so it takes Slot 2.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2},cur:'FIS'},
-{c:'WEB is connected to ALG (Slot 1) and FIS (Slot 2). Both slots are blocked, so WEB opens a new Slot 3.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2,WEB:3},cur:'WEB'},
-{c:'Done: 3 slots, zero clashes. Could it be 2? No. The five courses form a ring of 5, and an odd ring cannot be split into 2 groups.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2,WEB:3}}
+{c:'Program membaca file CSV: mahasiswa mana mengambil mata kuliah apa. Belum ada yang dijadwalkan.',e:0,a:{}},
+{c:'Dua mata kuliah yang diambil mahasiswa yang sama dihubungkan sebuah sisi. Sisi berarti: keduanya tidak boleh diujikan pada waktu yang sama.',e:1,a:{}},
+{c:'Contoh yang salah: ALG dan BD ditaruh di slot yang sama. Ani mengambil keduanya, jadi Ani punya dua ujian sekaligus. Sisi merah adalah bentroknya.',e:1,a:{ALG:1,BD:1},x:'ALG-BD'},
+{c:'Sekarang program yang sebenarnya (greedy). ALG diambil lebih dulu. Belum ada tetangga yang punya slot, jadi ALG mendapat Slot 1.',e:1,a:{ALG:1},cur:'ALG'},
+{c:'BD terhubung dengan ALG yang ada di Slot 1, jadi BD tidak boleh memakai Slot 1. BD mendapat Slot 2.',e:1,a:{ALG:1,BD:2},cur:'BD'},
+{c:'KAL hanya terhubung dengan BD (Slot 2) dan FIS (belum ditempatkan). Slot 1 bebas, jadi KAL bergabung dengan ALG di Slot 1.',e:1,a:{ALG:1,BD:2,KAL:1},cur:'KAL'},
+{c:'FIS terhubung dengan KAL (Slot 1), jadi FIS mengambil Slot 2.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2},cur:'FIS'},
+{c:'WEB terhubung dengan ALG (Slot 1) dan FIS (Slot 2). Kedua slot itu terlarang, jadi WEB membuka Slot 3 yang baru.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2,WEB:3},cur:'WEB'},
+{c:'Selesai: 3 slot, nol bentrok. Bisakah 2 slot? Tidak. Kelima mata kuliah membentuk siklus dengan 5 simpul, dan siklus ganjil tidak bisa dibagi menjadi 2 kelompok.',e:1,a:{ALG:1,BD:2,KAL:1,FIS:2,WEB:3}}
 ];
 var i=0;
 function draw(){
@@ -101,9 +101,9 @@ function draw(){
   }
   document.getElementById('slots').innerHTML=sh;
   document.getElementById('cap').textContent=s.c;
-  document.getElementById('ind').textContent='Step '+(i+1)+' of '+S.length;
+  document.getElementById('ind').textContent='Langkah '+(i+1)+' dari '+S.length;
   document.getElementById('back').style.visibility=i===0?'hidden':'visible';
-  document.getElementById('next').textContent=i===S.length-1?'Restart':'Next';
+  document.getElementById('next').textContent=i===S.length-1?'Ulangi':'Maju';
 }
 document.getElementById('back').onclick=function(){if(i>0){i--;draw()}};
 document.getElementById('next').onclick=function(){i=(i===S.length-1)?0:i+1;draw()};

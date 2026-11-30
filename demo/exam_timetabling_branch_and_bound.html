@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exam timetabling: branch and bound (least-cost search) walkthrough</title>
+<title>Penjadwalan ujian: langkah branch and bound (pencarian biaya terkecil)</title>
 <style>
 :root{
   --bg:#ffffff;--surface-1:#f5f4ef;--text-primary:#1f1e1d;--text-secondary:#5f5e5a;
@@ -48,22 +48,22 @@ button:active{transform:scale(.98)}
 </head>
 <body>
 <div class="wrap">
-<h1>Exam timetabling with branch and bound</h1>
-<p class="sub">Same data again. Branch and bound here is <b>least-cost search</b> (B&amp;B = BFS + least cost search):
-every live node (<i>simpul hidup</i>) waits in a queue Q with a cost estimate &#265; (<i>nilai taksiran</i>), and the
-node with the <b>smallest &#265;</b> is always expanded next as the E-node (<i>simpul-E</i>). The steps below are a replay
-of a real run of the Python implementation.</p>
+<h1>Penjadwalan ujian dengan branch and bound</h1>
+<p class="sub">Data yang sama lagi. Branch and bound di sini adalah <b>pencarian biaya terkecil</b> (B&amp;B = BFS + <i>least cost search</i>):
+setiap simpul hidup menunggu di antrian Q dengan nilai taksiran &#265;, dan simpul dengan <b>&#265; terkecil</b> selalu
+diekspansi berikutnya sebagai simpul-E. Langkah-langkah di bawah ini adalah putar ulang dari eksekusi nyata
+implementasi Python.</p>
 <div class="stats">
-  <div class="stat"><div class="k">Upper bound UB (greedy)</div><div class="v" id="sub">-</div></div>
-  <div class="stat"><div class="k">Lower bound LB (clique)</div><div class="v" id="slb">-</div></div>
-  <div class="stat"><div class="k">E-nodes expanded</div><div class="v" id="sexp">0</div></div>
-  <div class="stat"><div class="k">Killed (&#265; &ge; UB)</div><div class="v" id="scut">0</div></div>
-  <div class="stat"><div class="k">Live nodes in Q</div><div class="v" id="sq">0</div></div>
+  <div class="stat"><div class="k">Batas atas UB (greedy)</div><div class="v" id="sub">-</div></div>
+  <div class="stat"><div class="k">Batas bawah LB (klik)</div><div class="v" id="slb">-</div></div>
+  <div class="stat"><div class="k">Simpul-E diekspansi</div><div class="v" id="sexp">0</div></div>
+  <div class="stat"><div class="k">Dibunuh (&#265; &ge; UB)</div><div class="v" id="scut">0</div></div>
+  <div class="stat"><div class="k">Simpul hidup di Q</div><div class="v" id="sq">0</div></div>
 </div>
 <div class="row">
   <div>
     <table class="d">
-      <tr><th>Student</th><th>Takes</th></tr>
+      <tr><th>Mahasiswa</th><th>Mengambil</th></tr>
       <tr><td>Ani</td><td>ALG, BD</td></tr>
       <tr><td>Budi</td><td>BD, KAL</td></tr>
       <tr><td>Cici</td><td>KAL, FIS</td></tr>
@@ -73,33 +73,33 @@ of a real run of the Python implementation.</p>
     <p style="font-size:12px;color:var(--text-secondary);margin:8px 0 0;line-height:1.5">ALG Algoritma, BD Basis Data, KAL Kalkulus, FIS Fisika, WEB Pemrograman Web</p>
   </div>
   <div>
-    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Conflict graph of five courses</title><desc>Five course nodes in a ring; lines connect courses that share a student. Colors show the partial schedule of the current node.</desc></svg>
+    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Graf konflik lima mata kuliah</title><desc>Lima simpul mata kuliah membentuk cincin; sisi menghubungkan mata kuliah yang diambil mahasiswa yang sama. Warna menunjukkan jadwal parsial simpul saat ini.</desc></svg>
   </div>
 </div>
 <div id="slots" style="margin:8px 0 4px;min-height:30px"></div>
 <p id="cap" style="font-size:15px;line-height:1.6;margin:8px 0 12px;min-height:96px"></p>
 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-  <button id="back">Back</button>
-  <button id="next">Next</button>
-  <button id="play">Play</button>
-  <button id="jump">Skip to end</button>
+  <button id="back">Mundur</button>
+  <button id="next">Maju</button>
+  <button id="play">Putar</button>
+  <button id="jump">Lompat ke akhir</button>
   <span id="ind" style="font-size:13px;color:var(--text-secondary)"></span>
 </div>
-<h2>State-space tree (<i>pohon ruang status</i>)</h2>
+<h2>Pohon ruang status</h2>
 <div class="legend">
-  <span><i style="border-color:var(--enode);border-width:3px"></i>E-node (simpul-E)</span>
-  <span><i style="border-color:var(--border-strong)"></i>live node in Q</span>
-  <span><i style="border-color:var(--border-strong);background:var(--dead)"></i>already expanded</span>
-  <span><i style="border-color:#BA7517;border-style:dashed"></i>B: killed, &#265; &ge; UB</span>
-  <span><i style="border-color:#E24B4A;border-style:dashed"></i>&times;: clash, not generated</span>
+  <span><i style="border-color:var(--enode);border-width:3px"></i>simpul-E</span>
+  <span><i style="border-color:var(--border-strong)"></i>simpul hidup di Q</span>
+  <span><i style="border-color:var(--border-strong);background:var(--dead)"></i>sudah diekspansi</span>
+  <span><i style="border-color:#BA7517;border-style:dashed"></i>B: dibunuh, &#265; &ge; UB</span>
+  <span><i style="border-color:#E24B4A;border-style:dashed"></i>&times;: bentrok, tidak dibangkitkan</span>
 </div>
-<svg id="tree" width="100%" viewBox="0 0 700 345" role="img"><title>State-space tree</title><desc>Nodes numbered in generation order; each edge assigns a slot to one course; the number under a node is its cost estimate c-hat.</desc></svg>
-<p class="note">Level i assigns a slot to the i-th course in largest-degree-first order (ties by input order). A node may reuse
-any slot already in use or open exactly one new slot, so equivalent schedules that only rename slots are never generated.
-&#265;(node) = max(slots used so far, LB): never more than the slots any completion needs, so the first complete schedule taken
-from Q would be optimal.</p>
-<h2>Queue Q per step (like the slide's table)</h2>
-<table class="q" id="qt"><thead><tr><th style="width:90px">Simpul-E</th><th>Simpul hidup in Q (node: &#265;), smallest &#265; first</th></tr></thead><tbody></tbody></table>
+<svg id="tree" width="100%" viewBox="0 0 700 345" role="img"><title>Pohon ruang status</title><desc>Simpul dinomori sesuai urutan pembangkitan; setiap sisi memberi slot kepada satu mata kuliah; angka di bawah simpul adalah nilai taksiran c-topi.</desc></svg>
+<p class="note">Aras ke-i memberi slot kepada mata kuliah ke-i dalam urutan derajat terbesar dulu (seri diputus dengan urutan input).
+Sebuah simpul boleh memakai ulang slot yang sudah terpakai atau membuka tepat satu slot baru, sehingga jadwal setara yang hanya berbeda
+nama slot tidak pernah dibangkitkan. &#265;(simpul) = maks(slot terpakai sejauh ini, LB): tidak pernah melebihi jumlah slot yang dibutuhkan
+penyelesaian mana pun, sehingga jadwal lengkap pertama yang diambil dari Q pasti optimal.</p>
+<h2>Antrian Q per langkah (seperti tabel di slide)</h2>
+<table class="q" id="qt"><thead><tr><th style="width:90px">Simpul-E</th><th>Simpul hidup di Q (simpul: &#265;), &#265; terkecil dulu</th></tr></thead><tbody></tbody></table>
 </div>
 <script>
 var DATA={"labels":["ALG","BD","KAL","FIS","WEB"],"events":[{"kind":"start","lb":2,"ub":3,"order":["ALG","BD","KAL","FIS","WEB"],"greedy":[1,2,1,2,3]},{"kind":"push","id":0,"parent":null,"depth":0,"color":null,"used":0,"cost":2},{"kind":"enode","id":0,"depth":0,"cost":2,"queue":[]},{"kind":"push","id":1,"parent":0,"depth":1,"color":1,"used":1,"cost":2},{"kind":"enode","id":1,"depth":1,"cost":2,"queue":[]},{"kind":"clash","parent":1,"depth":2,"color":1},{"kind":"push","id":2,"parent":1,"depth":2,"color":2,"used":2,"cost":2},{"kind":"enode","id":2,"depth":2,"cost":2,"queue":[]},{"kind":"push","id":3,"parent":2,"depth":3,"color":1,"used":2,"cost":2},{"kind":"clash","parent":2,"depth":3,"color":2},{"kind":"prune","parent":2,"depth":3,"color":3,"used":3,"cost":3,"ub":3},{"kind":"enode","id":3,"depth":3,"cost":2,"queue":[]},{"kind":"clash","parent":3,"depth":4,"color":1},{"kind":"push","id":4,"parent":3,"depth":4,"color":2,"used":2,"cost":2},{"kind":"prune","parent":3,"depth":4,"color":3,"used":3,"cost":3,"ub":3},{"kind":"enode","id":4,"depth":4,"cost":2,"queue":[]},{"kind":"clash","parent":4,"depth":5,"color":1},{"kind":"clash","parent":4,"depth":5,"color":2},{"kind":"prune","parent":4,"depth":5,"color":3,"used":3,"cost":3,"ub":3},{"kind":"empty","ub":3}],"result":{"slots":3,"coloring":{"ALG":1,"BD":2,"KAL":1,"FIS":2,"WEB":3},"expanded":5,"pruned":3}};
@@ -108,7 +108,7 @@ var E=[['ALG','BD','Ani',228,62,'start'],['BD','KAL','Budi',254,160,'start'],['K
 var F={1:['#9FE1CB','#0F6E56','#04342C'],2:['#CECBF6','#534AB7','#26215C'],3:['#F5C4B3','#993C1D','#4A1B0C']};
 var EV=DATA.events, ORDER=EV[0].order, LB=EV[0].lb, UB0=EV[0].ub;
 var GREEDY={};DATA.labels.forEach(function(l,i){GREEDY[l]=EV[0].greedy[i]});
-/* ---- build tree nodes from the trace (numbering = generation order, as in the slides) ---- */
+/* ---- bangun simpul pohon dari jejak (penomoran = urutan pembangkitan, seperti di slide) ---- */
 var T={},seq=0,kids={};
 function addNode(o){o.no=++seq;T[o.key]=o;if(o.parent!==null&&o.parent!==undefined){(kids[o.parent]=kids[o.parent]||[]).push(o.key)}return o}
 function assign(key){var a={},k=key;while(k!==undefined&&k!==null&&T[k]&&T[k].depth>0){a[ORDER[T[k].depth-1]]=T[k].color;k=T[k].parent}return a}
@@ -117,20 +117,20 @@ EV.forEach(function(e,i){
   if(e.kind==='prune')addNode({key:'p'+i,parent:'n'+e.parent,depth:e.depth,color:e.color,cost:e.cost,type:'prune'});
   if(e.kind==='clash'){var o={key:'c'+i,parent:'n'+e.parent,depth:e.depth,color:e.color,type:'clash'};T[o.key]=o;(kids[o.parent]=kids[o.parent]||[]).push(o.key)}
 });
-/* tidy layout: leaves left to right, parents centred over children */
+/* tata letak rapi: daun dari kiri ke kanan, induk di tengah atas anak-anaknya */
 var X={},leaf=0;
 function lay(k){var c=kids[k]||[];if(!c.length){X[k]=leaf++;return X[k]}var s=0;c.forEach(function(ch){s+=lay(ch)});X[k]=s/c.length;return X[k]}
 lay('n0');
 var W=700,maxLeaf=Math.max(1,leaf-1),PADL=30,PADR=70;
 function px(k){return PADL+X[k]*(W-PADL-PADR)/maxLeaf}
 function py(k){return 26+T[k].depth*58}
-/* ---- frames ---- */
+/* ---- bingkai langkah ---- */
 var S=[],state={live:{},dead:{},shown:{},enode:null,exp:0,cut:0,ub:UB0,qrows:[]};
 function snap(cap,extra){var s=JSON.parse(JSON.stringify(state));s.cap=cap;for(var k in extra)s[k]=extra[k];S.push(s)}
 function qList(){return Object.keys(state.live).map(function(k){return T[k]}).sort(function(a,b){return a.cost-b.cost||b.depth-a.depth||a.no-b.no})}
-function qText(){var l=qList();return l.length?l.map(function(n){return n.no+': '+n.cost}).join(', '):'(empty)'}
+function qText(){var l=qList();return l.length?l.map(function(n){return n.no+': '+n.cost}).join(', '):'(kosong)'}
 state.shown['n0']=1;state.live['n0']=1;
-snap('Greedy (Welsh–Powell) already found a 3-slot schedule, so the upper bound UB = '+UB0+'. Any two connected courses clash, so at least LB = '+LB+' slots are needed. Root node 1 (nothing scheduled yet) goes into Q with ĉ = max(0, LB) = '+LB+'. Question: is there a schedule with fewer than '+UB0+' slots?',{a:{},qnote:'1'});
+snap('Greedy (Welsh–Powell) sudah menemukan jadwal 3 slot, jadi batas atas UB = '+UB0+'. Dua mata kuliah yang terhubung pasti bentrok, jadi minimal dibutuhkan LB = '+LB+' slot. Simpul akar 1 (belum ada yang dijadwalkan) masuk ke Q dengan ĉ = maks(0, LB) = '+LB+'. Pertanyaannya: adakah jadwal dengan kurang dari '+UB0+' slot?',{a:{},qnote:'1'});
 state.qrows.push(['–','1: '+LB]);
 var i=0;
 while(i<EV.length){
@@ -139,27 +139,27 @@ while(i<EV.length){
     var k='n'+e.id,n=T[k];
     state.enode=k;delete state.live[k];state.exp++;
     var course=n.depth<ORDER.length?ORDER[n.depth]:null;
-    snap('Q is not empty. Take the live node with the smallest ĉ: node '+n.no+' (ĉ = '+n.cost+') becomes the E-node. '+(n.depth===0?'It has no course scheduled yet.':'Its partial schedule is shown on the graph.')+' Next course to place: '+course+'.',{a:assign(k)});
+    snap('Q tidak kosong. Ambil simpul hidup dengan ĉ terkecil: simpul '+n.no+' (ĉ = '+n.cost+') menjadi simpul-E. '+(n.depth===0?'Belum ada mata kuliah yang dijadwalkan.':'Jadwal parsialnya ditampilkan pada graf.')+' Mata kuliah berikutnya yang ditempatkan: '+course+'.',{a:assign(k)});
     var j=i+1,parts=[],cut=0,clash=0,pushed=[];
     while(j<EV.length&&['clash','prune','push','incumbent'].indexOf(EV[j].kind)>=0){
       var c=EV[j];
-      if(c.kind==='clash'){state.shown['c'+j]=1;clash++;parts.push('Slot '+c.color+' clashes with a connected course (not generated)')}
-      if(c.kind==='prune'){state.shown['p'+j]=1;state.cut++;cut++;parts.push('node '+T['p'+j].no+' ('+course+'=Slot '+c.color+') opens slot '+c.color+', so ĉ = '+c.cost+' ≥ UB = '+state.ub+': killed (B)')}
-      if(c.kind==='push'){state.shown['n'+c.id]=1;state.live['n'+c.id]=1;pushed.push(T['n'+c.id]);parts.push('node '+T['n'+c.id].no+' ('+course+'=Slot '+c.color+') ĉ = '+c.cost+', added to Q')}
-      if(c.kind==='incumbent'){state.ub=c.ub;parts.push('this is a complete schedule, the new UB is '+c.ub)}
+      if(c.kind==='clash'){state.shown['c'+j]=1;clash++;parts.push('Slot '+c.color+' bentrok dengan mata kuliah yang terhubung (tidak dibangkitkan)')}
+      if(c.kind==='prune'){state.shown['p'+j]=1;state.cut++;cut++;parts.push('simpul '+T['p'+j].no+' ('+course+'=Slot '+c.color+') membuka slot '+c.color+', jadi ĉ = '+c.cost+' ≥ UB = '+state.ub+': dibunuh (B)')}
+      if(c.kind==='push'){state.shown['n'+c.id]=1;state.live['n'+c.id]=1;pushed.push(T['n'+c.id]);parts.push('simpul '+T['n'+c.id].no+' ('+course+'=Slot '+c.color+') ĉ = '+c.cost+', dimasukkan ke Q')}
+      if(c.kind==='incumbent'){state.ub=c.ub;parts.push('ini jadwal lengkap, UB yang baru adalah '+c.ub)}
       j++;
     }
     state.dead[k]=1;
     state.qrows.push([String(n.no),qText()]);
-    snap('Generate the children of node '+n.no+' (placing '+course+'): '+parts.join('; ')+'.'+(pushed.length?'':' No child survives, so this branch ends here.'),{a:assign(k)});
+    snap('Bangkitkan anak-anak simpul '+n.no+' (menempatkan '+course+'): '+parts.join('; ')+'.'+(pushed.length?'':' Tidak ada anak yang bertahan, jadi cabang ini berhenti di sini.'),{a:assign(k)});
     state.enode=null;i=j;continue;
   }
-  if(e.kind==='kill'){var kk='n'+e.id;delete state.live[kk];state.dead[kk]=1;state.cut++;state.qrows.push([String(T[kk].no),'killed: ĉ = '+e.cost+' ≥ UB']);snap('Node '+T[kk].no+' has ĉ = '+e.cost+' ≥ UB = '+e.ub+', so it is killed without being expanded.',{a:assign(kk)})}
-  if(e.kind==='goal'){state.enode='n'+e.id;snap('The node taken from Q colors every course: it is a goal node (simpul solusi) with the least ĉ, so it is optimal. Stop.',{a:assign('n'+e.id),final:true})}
-  if(e.kind==='empty'){state.qrows.push(['–','(empty) → stop']);snap('Q is empty. Every branch that could use fewer than '+e.ub+' slots has been expanded or killed, so no 2-slot schedule exists. The greedy schedule is proven optimal: '+e.ub+' slots. ALG and KAL in Slot 1, BD and FIS in Slot 2, WEB in Slot 3.',{a:GREEDY,final:true})}
+  if(e.kind==='kill'){var kk='n'+e.id;delete state.live[kk];state.dead[kk]=1;state.cut++;state.qrows.push([String(T[kk].no),'dibunuh: ĉ = '+e.cost+' ≥ UB']);snap('Simpul '+T[kk].no+' punya ĉ = '+e.cost+' ≥ UB = '+e.ub+', jadi dibunuh tanpa diekspansi.',{a:assign(kk)})}
+  if(e.kind==='goal'){state.enode='n'+e.id;snap('Simpul yang diambil dari Q sudah mewarnai semua mata kuliah: ini simpul solusi dengan ĉ terkecil, jadi optimal. Berhenti.',{a:assign('n'+e.id),final:true})}
+  if(e.kind==='empty'){state.qrows.push(['–','(kosong) → berhenti']);snap('Q kosong. Setiap cabang yang masih mungkin memakai kurang dari '+e.ub+' slot sudah diekspansi atau dibunuh, jadi tidak ada jadwal 2 slot. Jadwal greedy terbukti optimal: '+e.ub+' slot.',{a:GREEDY,final:true})}
   i++;
 }
-/* ---- drawing ---- */
+/* ---- menggambar ---- */
 var cur=0,timer=null;
 function drawGraph(a){
   var h='';
@@ -204,19 +204,19 @@ function draw(){
   document.getElementById('sq').textContent=Object.keys(s.live).length;
   var qb='';s.qrows.forEach(function(r,i){qb+='<tr'+(i===s.qrows.length-1?' class="now"':'')+'><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'});
   document.querySelector('#qt tbody').innerHTML=qb;
-  document.getElementById('ind').textContent='Step '+(cur+1)+' of '+S.length;
+  document.getElementById('ind').textContent='Langkah '+(cur+1)+' dari '+S.length;
   document.getElementById('back').style.visibility=cur===0?'hidden':'visible';
-  document.getElementById('next').textContent=cur===S.length-1?'Restart':'Next';
+  document.getElementById('next').textContent=cur===S.length-1?'Ulangi':'Maju';
   document.getElementById('jump').style.visibility=cur<S.length-1?'visible':'hidden';
 }
-function stop(){if(timer){clearInterval(timer);timer=null;document.getElementById('play').textContent='Play'}}
+function stop(){if(timer){clearInterval(timer);timer=null;document.getElementById('play').textContent='Putar'}}
 document.getElementById('back').onclick=function(){stop();if(cur>0){cur--;draw()}};
 document.getElementById('next').onclick=function(){stop();cur=(cur===S.length-1)?0:cur+1;draw()};
 document.getElementById('jump').onclick=function(){stop();cur=S.length-1;draw()};
 document.getElementById('play').onclick=function(){
   if(timer){stop();return}
   if(cur===S.length-1)cur=0;
-  document.getElementById('play').textContent='Pause';
+  document.getElementById('play').textContent='Jeda';
   timer=setInterval(function(){if(cur<S.length-1){cur++;draw()}else stop()},1800);
   draw();
 };

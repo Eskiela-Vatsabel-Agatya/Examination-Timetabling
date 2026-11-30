@@ -21,13 +21,13 @@ a.card span{display:block;font-size:13px;color:var(--text-secondary)}
 <body>
 <div class="wrap">
 <h1>Penjadwalan ujian berbasis pewarnaan graf: demo</h1>
-<p class="sub">Kelompok 8, Desain dan Analisis Algoritma, Informatika UNS. Semua halaman berjalan offline (satu file HTML) dan
+<p class="sub">Kelompok 8, Desain dan Analisis Algoritma, Informatika UNS. Semua halaman berjalan tanpa internet (satu file HTML) dan
 mengikuti mode terang/gelap. Data mainan: 5 mata kuliah dan 5 mahasiswa (<code>data/sample/toy.csv</code>).</p>
 <a class="card" href="exam_timetabling_walkthrough.html"><b>1. Dari data ke graf konflik ke jadwal (greedy)</b>
 <span>Data pendaftaran menjadi graf konflik, lalu greedy memberi slot satu per satu. Hasil: 3 slot.</span></a>
-<a class="card" href="exam_timetabling_backtracking.html"><b>2. Backtracking (runut-balik)</b>
+<a class="card" href="exam_timetabling_backtracking.html"><b>2. Runut-balik (backtracking)</b>
 <span>Mencoba 2 slot, menemui bentrok, mundur, membuktikan 2 slot mustahil, lalu menemukan jadwal 3 slot.</span></a>
-<a class="card" href="exam_timetabling_branch_and_bound.html"><b>3. Branch and bound (least-cost search)</b>
+<a class="card" href="exam_timetabling_branch_and_bound.html"><b>3. Branch and bound (pencarian biaya terkecil)</b>
 <span>Antrian Q simpul hidup dengan nilai taksiran &#265;, simpul-E dengan &#265; terkecil, simpul dibunuh bila &#265; &ge; UB (greedy = 3).
 Jejak langkah diambil dari eksekusi nyata implementasi Python.</span></a>
 <a class="card" href="greedy_weakness.html"><b>4. Kelemahan greedy</b>

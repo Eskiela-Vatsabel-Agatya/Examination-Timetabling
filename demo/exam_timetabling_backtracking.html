@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exam timetabling: backtracking walkthrough</title>
+<title>Penjadwalan ujian: langkah runut-balik</title>
 <style>
 :root{
   --bg:#ffffff;--surface-1:#f5f4ef;--text-primary:#1f1e1d;--text-secondary:#5f5e5a;
@@ -39,16 +39,16 @@ button:active{transform:scale(.98)}
 </head>
 <body>
 <div class="wrap">
-<h1>Exam timetabling with backtracking</h1>
-<p class="sub">Same data as the greedy walkthrough. Watch the program try a slot, hit a clash, and take its choice back.</p>
+<h1>Penjadwalan ujian dengan runut-balik (backtracking)</h1>
+<p class="sub">Data sama dengan contoh greedy. Perhatikan program mencoba sebuah slot, menemui bentrok, lalu membatalkan pilihannya (runut-balik).</p>
 <div class="stats">
-  <div class="stat"><div class="k">Slots allowed</div><div class="v" id="sm">2</div></div>
-  <div class="stat"><div class="k">Backtracks so far</div><div class="v" id="sb">0</div></div>
+  <div class="stat"><div class="k">Slot yang tersedia</div><div class="v" id="sm">2</div></div>
+  <div class="stat"><div class="k">Runut-balik sejauh ini</div><div class="v" id="sb">0</div></div>
 </div>
 <div class="row">
   <div>
     <table class="d">
-      <tr><th>Student</th><th>Takes</th></tr>
+      <tr><th>Mahasiswa</th><th>Mengambil</th></tr>
       <tr><td>Ani</td><td>ALG, BD</td></tr>
       <tr><td>Budi</td><td>BD, KAL</td></tr>
       <tr><td>Cici</td><td>KAL, FIS</td></tr>
@@ -58,16 +58,16 @@ button:active{transform:scale(.98)}
     <p style="font-size:12px;color:var(--text-secondary);margin:8px 0 0;line-height:1.5">ALG Algoritma, BD Basis Data, KAL Kalkulus, FIS Fisika, WEB Pemrograman Web</p>
   </div>
   <div>
-    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Conflict graph of five courses</title><desc>Five course nodes in a ring; lines connect courses that share a student</desc></svg>
+    <svg id="g" width="100%" viewBox="0 0 340 250" role="img"><title>Graf konflik lima mata kuliah</title><desc>Lima simpul mata kuliah membentuk cincin; sisi menghubungkan mata kuliah yang diambil mahasiswa yang sama</desc></svg>
   </div>
 </div>
 <div id="slots" style="margin:12px 0 4px;min-height:30px"></div>
 <p id="cap" style="font-size:15px;line-height:1.6;margin:8px 0 12px;min-height:72px"></p>
 <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-  <button id="back">Back</button>
-  <button id="next">Next</button>
-  <button id="play">Play</button>
-  <button id="jump">Skip to 3 slots</button>
+  <button id="back">Mundur</button>
+  <button id="next">Maju</button>
+  <button id="play">Putar</button>
+  <button id="jump">Lompat ke 3 slot</button>
   <span id="ind" style="font-size:13px;color:var(--text-secondary)"></span>
 </div>
 </div>
@@ -82,11 +82,11 @@ function cp(o){var r={};for(var k in o)r[k]=o[k];return r}
 function run(m){
   var a={};
   T.push({k:'start',m:m,a:{},cap:m===2
-    ?'Backtracking looks for the fewest slots, so it starts small: 2 slots. Courses are handled in the order ALG, BD, KAL, FIS, WEB. (1 slot is skipped here because any two connected courses already clash.)'
-    :'2 slots is impossible, so the program raises the limit to 3 slots and starts again from ALG.'});
+    ?'Runut-balik mencari jumlah slot paling sedikit, jadi mulai dari yang kecil: 2 slot. Mata kuliah diproses dengan urutan ALG, BD, KAL, FIS, WEB. (1 slot dilewati karena dua mata kuliah yang terhubung pasti bentrok.)'
+    :'2 slot mustahil, jadi program menaikkan batasnya menjadi 3 slot dan mulai lagi dari ALG.'});
   function rec(k){
     if(k===ORDER.length){
-      T.push({k:'done',m:m,a:cp(a),cap:'All 5 courses are placed with no clash. 3 slots is the minimum, and backtracking has proven that 2 was impossible.'});
+      T.push({k:'done',m:m,a:cp(a),cap:'Kelima mata kuliah sudah ditempatkan tanpa bentrok. 3 slot adalah minimum, dan runut-balik sudah membuktikan bahwa 2 slot mustahil.'});
       return true;
     }
     var n=ORDER[k];
@@ -94,22 +94,22 @@ function run(m){
       var by=null;
       ADJ[n].forEach(function(x){if(!by&&a[x]===c)by=x});
       if(by){
-        T.push({k:'try',ok:false,m:m,n:n,col:c,by:by,a:cp(a),cap:n+': try Slot '+c+'. '+by+' already has Slot '+c+', so this is a clash. Try the next slot.'});
+        T.push({k:'try',ok:false,m:m,n:n,col:c,by:by,a:cp(a),cap:n+': coba Slot '+c+'. '+by+' sudah memakai Slot '+c+', jadi bentrok. Coba slot berikutnya.'});
       }else{
         a[n]=c;
-        T.push({k:'try',ok:true,m:m,n:n,col:c,a:cp(a),cap:n+': try Slot '+c+'. No connected course uses it, so keep it and move on to the next course.'});
+        T.push({k:'try',ok:true,m:m,n:n,col:c,a:cp(a),cap:n+': coba Slot '+c+'. Tidak ada mata kuliah terhubung yang memakainya, jadi simpan dan lanjut ke mata kuliah berikutnya.'});
         if(rec(k+1))return true;
         delete a[n];
-        T.push({k:'undo',m:m,n:n,col:c,a:cp(a),cap:'Take back '+n+"'s Slot "+c+' and try its next option.'});
+        T.push({k:'undo',m:m,n:n,col:c,a:cp(a),cap:'Batalkan Slot '+c+' milik '+n+' lalu coba pilihan berikutnya.'});
       }
     }
     T.push({k:'dead',m:m,n:n,a:cp(a),cap:k===0
-      ?'ALG has no option left. Every combination with '+m+' slots has been tried and all of them clash.'
-      :n+' has no slot left that works. The choice made for an earlier course must be the problem, so go back.'});
+      ?'ALG tidak punya pilihan lagi. Semua kombinasi dengan '+m+' slot sudah dicoba dan semuanya bentrok.'
+      :n+' tidak punya slot yang bisa dipakai lagi. Berarti pilihan untuk mata kuliah sebelumnya yang bermasalah, jadi mundur (runut-balik).'});
     return false;
   }
   var ok=rec(0);
-  if(!ok)T.push({k:'fail',m:m,a:{},cap:'Result: 2 slots is impossible for this data. The five courses form a ring of 5, and an odd ring cannot be split into 2 groups.'});
+  if(!ok)T.push({k:'fail',m:m,a:{},cap:'Hasil: 2 slot mustahil untuk data ini. Kelima mata kuliah membentuk siklus dengan 5 simpul, dan siklus ganjil tidak bisa dibagi menjadi 2 kelompok.'});
 }
 run(2);
 var jumpIdx=T.length;
@@ -131,7 +131,7 @@ function draw(){
     if(isCur){
       sw=3;
       if(ev.k==='try'&&!ev.ok){stroke='#E24B4A';dash=' stroke-dasharray="5 3"';fill='var(--surface-1)';txt='var(--text-primary)';sub='slot '+ev.col+' \u00d7';}
-      if(ev.k==='dead'){stroke='#E24B4A';dash=' stroke-dasharray="5 3"';fill='var(--surface-1)';txt='var(--text-primary)';sub='stuck';}
+      if(ev.k==='dead'){stroke='#E24B4A';dash=' stroke-dasharray="5 3"';fill='var(--surface-1)';txt='var(--text-primary)';sub='buntu';}
     }
     h+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="24" style="fill:'+fill+';stroke:'+stroke+'" stroke-width="'+sw+'"'+dash+'/>';
     h+='<text x="'+p[0]+'" y="'+(p[1]+(sub?-2:0))+'" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" style="fill:'+txt+'">'+n+'</text>';
@@ -151,19 +151,19 @@ function draw(){
   var bt=0;for(var j=0;j<=i;j++){if(T[j].k==='undo'&&T[j].m===ev.m)bt++}
   document.getElementById('sm').textContent=ev.m;
   document.getElementById('sb').textContent=bt;
-  document.getElementById('ind').textContent='Step '+(i+1)+' of '+T.length;
+  document.getElementById('ind').textContent='Langkah '+(i+1)+' dari '+T.length;
   document.getElementById('back').style.visibility=i===0?'hidden':'visible';
-  document.getElementById('next').textContent=i===T.length-1?'Restart':'Next';
+  document.getElementById('next').textContent=i===T.length-1?'Ulangi':'Maju';
   document.getElementById('jump').style.visibility=i<jumpIdx?'visible':'hidden';
 }
-function stop(){if(timer){clearInterval(timer);timer=null;document.getElementById('play').textContent='Play'}}
+function stop(){if(timer){clearInterval(timer);timer=null;document.getElementById('play').textContent='Putar'}}
 document.getElementById('back').onclick=function(){stop();if(i>0){i--;draw()}};
 document.getElementById('next').onclick=function(){stop();i=(i===T.length-1)?0:i+1;draw()};
 document.getElementById('jump').onclick=function(){stop();i=jumpIdx;draw()};
 document.getElementById('play').onclick=function(){
   if(timer){stop();return}
   if(i===T.length-1)i=0;
-  document.getElementById('play').textContent='Pause';
+  document.getElementById('play').textContent='Jeda';
   timer=setInterval(function(){if(i<T.length-1){i++;draw()}else stop()},1100);
   draw();
 };
