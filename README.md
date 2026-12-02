@@ -205,20 +205,63 @@ Greedy Welsh–Powell: D. J. A. Welsh and M. B. Powell, "An upper bound for the 
 graph and its application to timetabling problems," *The Computer Journal*, vol. 10, no. 1,
 pp. 85–86, 1967.
 
+
 ## 7. Struktur repositori
 
+```text
+Examination-Timetabling/
+├── main.py                      # CLI (solve / compare / stats)
+├── README.md                    # Dokumentasi proyek
+├── requirements.txt             # Dependensi Python
+├── .gitignore
+├── .gitattributes
+│
+├── timetabling/                 # Graf konflik, validasi, dan algoritma
+│   ├── graph.py
+│   ├── validate.py
+│   ├── greedy.py
+│   ├── backtracking.py
+│   ├── branch_and_bound.py
+│   ├── brute_force.py
+│   ├── io.py
+│   └── metrics.py
+│
+├── generator/                   # Pembangkit data pendaftaran sintetis
+│   └── generate_enrollment.py
+│
+├── experiments/                 # Eksperimen dan visualisasi hasil
+│   ├── run_experiments.py
+│   ├── make_figures.py
+│   └── summarize.py
+│
+├── data/
+│   ├── sample/                  # Dataset contoh
+│   │   ├── README.md
+│   │   ├── toy.csv
+│   │   ├── toy_courses.csv
+│   │   └── path4.csv
+│   ├── synthetic/               # Data sintetis (dibangkitkan ulang)
+│   │   └── README.md
+│   └── toronto/                 # Benchmark Toronto dan SOURCE.txt
+│
+├── results/                     # CSV hasil eksperimen dan ringkasan
+│   ├── e2_colorings/             # Hasil pewarnaan algoritma (.json)
+│   ├── RESULTS_SUMMARY.md
+│   ├── summary_notes.md
+│   ├── environment.txt
+│   └── run_log.txt
+│
+├── figures/                     # Visualisasi hasil eksperimen (PNG 300 dpi)
+│   └── fig_*.png
+│
+├── tests/                       # Pengujian menggunakan pytest
+│   └── test_timetabling.py
+│
+└── File_Projek/                  # Dokumen proyek
+    ├── Kelompok 8_PPT Projek.pdf
+    └── Kelompok 8_Paper Projek.pdf
 ```
-main.py                      CLI (solve / compare / stats)
-timetabling/                 graf konflik, validasi, dan kelima algoritma
-generator/                   pembangkit data pendaftaran sintetis
-experiments/                 run_experiments.py, make_figures.py, summarize.py
-data/sample/                 toy.csv, path4.csv
-data/synthetic/              dibangkitkan ulang oleh run_experiments.py (tidak di-commit)
-data/toronto/                benchmark Toronto + SOURCE.txt
-results/                     CSV hasil + RESULTS_SUMMARY.md + environment.txt
-figures/                     PNG 300 dpi (label berbahasa Indonesia)
-tests/                       pytest
-```
+
 
 ## 8. Status untuk Fase 2 (makalah)
 
