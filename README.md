@@ -174,7 +174,6 @@ python -m pytest -q                              # semua uji
 python experiments/run_experiments.py            # E0–E3, 4 proses paralel (± 32 menit di mesin uji)
 python experiments/make_figures.py               # figures/*.png dari results/*.csv
 python experiments/summarize.py                  # results/RESULTS_SUMMARY.md dari CSV
-python experiments/build_demo.py                 # demo B&B dari jejak eksekusi nyata
 ```
 
 Opsi: `--only e0,e2`, `--workers N`, `--seeds N`, `--timeout S`, `--toronto-timeout S`,
@@ -212,13 +211,12 @@ pp. 85–86, 1967.
 main.py                      CLI (solve / compare / stats)
 timetabling/                 graf konflik, validasi, dan kelima algoritma
 generator/                   pembangkit data pendaftaran sintetis
-experiments/                 run_experiments.py, make_figures.py, build_demo.py
+experiments/                 run_experiments.py, make_figures.py, summarize.py
 data/sample/                 toy.csv, path4.csv
 data/synthetic/              dibangkitkan ulang oleh run_experiments.py (tidak di-commit)
 data/toronto/                benchmark Toronto + SOURCE.txt
 results/                     CSV hasil + RESULTS_SUMMARY.md + environment.txt
 figures/                     PNG 300 dpi (label berbahasa Indonesia)
-demo/                        visualisasi HTML interaktif (buka demo/index.html)
 tests/                       pytest
 ```
 
@@ -232,9 +230,11 @@ Fase 2 dan 3 **hanya** mengambil angka dari file berikut:
 - `figures/fig_runtime_vs_n.png`, `fig_slots_vs_n.png`, `fig_nodes_vs_n.png`, `fig_gap_greedy.png`,
   `fig_toy_graph.png`, `fig_toronto_bar.png`, `fig_flowchart.png` (+ `fig_flowchart.mmd`),
   `fig_greedy_orders.png`
-- Demo: `demo/index.html`
 
 ### Catatan perubahan (CHANGELOG)
 - 2026-11-27, Fase 1: implementasi lima metode, CLI, generator, eksperimen E0–E3, gambar, demo
   (B&B dibangun ulang sebagai *least-cost search*; demo walkthrough dan backtracking disalin tanpa
   perubahan), dan pytest.
+- 2026-12-02: semua demo HTML (`demo/`) dan `experiments/build_demo.py` dihapus dari repositori ini;
+  visualisasi interaktif sekarang hanya ada di repositori DAA-Project-All. Kode algoritma dan hasil
+  eksperimen tidak diubah.

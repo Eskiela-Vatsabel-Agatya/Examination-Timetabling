@@ -1,6 +1,6 @@
 # Data contoh
 
-- `toy.csv`: 5 mata kuliah, 5 mahasiswa (sama persis dengan data di `demo/exam_timetabling_walkthrough.html`).
+- `toy.csv`: 5 mata kuliah, 5 mahasiswa (sama dengan contoh di makalah dan presentasi).
   Ani: ALG, BD · Budi: BD, KAL · Cici: KAL, FIS · Dedi: ALG, WEB · Eka: WEB, FIS.
   Graf konfliknya berupa siklus ganjil C5, sehingga χ(G) = 3.
 - `toy_courses.csv`: nama lengkap mata kuliah (opsional, hanya untuk tampilan).
